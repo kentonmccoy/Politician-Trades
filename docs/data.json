@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "Dec 08, 2026",
+ "updated": "Dec 09, 2026",
  "window_days": 90,
  "trades": [
   {
@@ -98,6 +98,14 @@
    "date": "Nov 17",
    "iso": "2026-11-17",
    "who": "Rep. Kevin Hern (OK-1)"
+  },
+  {
+   "t": "TBLA",
+   "side": "Sell",
+   "size": "$1,001\u2013$15,000",
+   "date": "Nov 16",
+   "iso": "2026-11-16",
+   "who": "Rep. Daniel Goldman (NY-10)"
   },
   {
    "t": "PG",
@@ -676,6 +684,30 @@
    "who": "Rep. David J. Taylor (OH-2)"
   },
   {
+   "t": "CVX",
+   "side": "Sell",
+   "size": "$15,001\u2013$50,000",
+   "date": "Nov 2",
+   "iso": "2026-11-02",
+   "who": "Rep. Carol Devine Miller (WV-1)"
+  },
+  {
+   "t": "EOG",
+   "side": "Sell",
+   "size": "$1,001\u2013$15,000",
+   "date": "Nov 2",
+   "iso": "2026-11-02",
+   "who": "Rep. Carol Devine Miller (WV-1)"
+  },
+  {
+   "t": "SPGI",
+   "side": "Buy",
+   "size": "$15,001\u2013$50,000",
+   "date": "Nov 2",
+   "iso": "2026-11-02",
+   "who": "Rep. Carol Devine Miller (WV-1)"
+  },
+  {
    "t": "BBIO",
    "side": "Buy",
    "size": "$1,001\u2013$15,000",
@@ -770,38 +802,6 @@
    "date": "Oct 29",
    "iso": "2026-10-29",
    "who": "Rep. Robert For Onder (MO-3)"
-  },
-  {
-   "t": "PEP",
-   "side": "Sell",
-   "size": "$15,001\u2013$50,000",
-   "date": "Oct 29",
-   "iso": "2026-10-29",
-   "who": "Rep. Robert For Onder (MO-3)"
-  },
-  {
-   "t": "VZ",
-   "side": "Sell",
-   "size": "$1,001\u2013$15,000",
-   "date": "Oct 29",
-   "iso": "2026-10-29",
-   "who": "Rep. Robert For Onder (MO-3)"
-  },
-  {
-   "t": "NVDA",
-   "side": "Sell",
-   "size": "$1,001\u2013$15,000",
-   "date": "Oct 28",
-   "iso": "2026-10-28",
-   "who": "Rep. Michael Rulli (OH-6)"
-  },
-  {
-   "t": "DIS",
-   "side": "Sell",
-   "size": "$1,001\u2013$15,000",
-   "date": "Oct 28",
-   "iso": "2026-10-28",
-   "who": "Rep. Pete Sessions (TX-17)"
   }
  ],
  "hot": [
@@ -820,27 +820,6 @@
    "sell": 0
   },
   {
-   "t": "TSM",
-   "buyers": 2,
-   "sellers": 0,
-   "buy": 24002,
-   "sell": 0
-  },
-  {
-   "t": "DDOG",
-   "buyers": 1,
-   "sellers": 0,
-   "buy": 83001,
-   "sell": 0
-  },
-  {
-   "t": "EL",
-   "buyers": 1,
-   "sellers": 0,
-   "buy": 83001,
-   "sell": 0
-  },
-  {
    "t": "MBGL",
    "buyers": 1,
    "sellers": 0,
@@ -855,7 +834,7 @@
    "sell": 0
   },
   {
-   "t": "GH",
+   "t": "SPGI",
    "buyers": 1,
    "sellers": 0,
    "buy": 32500,
@@ -874,39 +853,60 @@
    "sellers": 0,
    "buy": 24002,
    "sell": 0
+  },
+  {
+   "t": "BBIO",
+   "buyers": 1,
+   "sellers": 0,
+   "buy": 16001,
+   "sell": 0
+  },
+  {
+   "t": "MU",
+   "buyers": 2,
+   "sellers": 1,
+   "buy": 32002,
+   "sell": 16001
+  },
+  {
+   "t": "MRSH",
+   "buyers": 1,
+   "sellers": 0,
+   "buy": 16001,
+   "sell": 0
   }
  ],
  "vol": [
+  {
+   "t": "SPYM",
+   "x": 3.2
+  },
   {
    "t": "BNPQF",
    "x": 2.8
   },
   {
-   "t": "TSLA",
-   "x": 2.1
-  },
-  {
-   "t": "LYB",
-   "x": 2.0
-  },
-  {
-   "t": "ARE",
-   "x": 1.8
-  },
-  {
    "t": "AZO",
+   "x": 2.5
+  },
+  {
+   "t": "APP",
+   "x": 1.9
+  },
+  {
+   "t": "C",
+   "x": 1.9
+  },
+  {
+   "t": "IBM",
+   "x": 1.9
+  },
+  {
+   "t": "CMCSA",
    "x": 1.8
   },
   {
-   "t": "SHOP",
-   "x": 1.8
-  },
-  {
-   "t": "SPYM",
-   "x": 1.8
-  },
-  {
-   "t": "CMBS",
+   "t": "T",
    "x": 1.7
   }
  ],
@@ -917,11 +917,11 @@
   },
   {
    "t": "STLN",
-   "x": 4.9
+   "x": 3.3
   },
   {
    "t": "NVDA",
-   "x": 3.3
+   "x": 3.2
   },
   {
    "t": "SNEJF",
@@ -929,100 +929,100 @@
   },
   {
    "t": "ACLLY",
-   "x": 2.4
+   "x": 2.5
   },
   {
    "t": "AMD",
-   "x": 1.9
+   "x": 1.8
   },
   {
    "t": "TOELF",
    "x": 1.8
   },
   {
-   "t": "FOXA",
+   "t": "PNFP",
    "x": 1.7
   }
  ],
  "news": {
   "AAPL": [
    {
-    "h": "Apple Stock Is Expensive. Don\u2019t Sell It.",
-    "u": "https://finnhub.io/api/news?id=9a4f9fc8270cc6a7a96f89c751e9cd7edebdec7ae070a12bef34ba54ade772a7",
+    "h": "How major US stock indexes fared Tuesday 12/8/2026",
+    "u": "https://finnhub.io/api/news?id=f51d9671613f4c14db151f469060e1aa8df7ffc660f878afccbe4d7e0400a604",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "iPhone owners can claim a piece of Apple\u2019s $250 million Siri settlement\u2014and the fewer people who file by Dec. 21, the more everyone gets",
-    "u": "https://finnhub.io/api/news?id=671e7f2761ee79747f11acbc1873f50e5ec3378d1c9dc856cbc578f2329d5c88",
+    "h": "Asian stocks mostly rise after two-day drop but AI worries linger",
+    "u": "https://finnhub.io/api/news?id=a846bd329c90ed26e3f7992720885bf3a7d2ccbb5d27aeee71582c99332786e7",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Brave Sues Google Over Alleged Antitrust Violations",
-    "u": "https://finnhub.io/api/news?id=ccc3e7e883780199c9235d73a97a32678933a9b3f98fd84004a594b43b74c1cc",
+    "h": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+    "u": "https://finnhub.io/api/news?id=f7d096809b49ce94152fca5cc55865199631e97734fd30ab99ab16e3880f63dd",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "ACN": [
    {
-    "h": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
-    "u": "https://finnhub.io/api/news?id=f6a55f41a9986545a203431d14484be8d243755201ae0149c895d528ab5f1358",
+    "h": "NYC AI startup Zo raises $20M, credits city for fostering tech innovation over San Francisco",
+    "u": "https://finnhub.io/api/news?id=91354283c252f1dd49f3d227a30974737aba857a372414bad5fa9514b047a825",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Here's Why Accenture (ACN) Fell More Than Broader Market",
-    "u": "https://finnhub.io/api/news?id=b3f5adab35c4f5a761821bdc47d44df6abba26a1602b3a594870cf1a8d5e2e5d",
+    "h": "What Just Happened To Accenture Stock At $248?",
+    "u": "https://finnhub.io/api/news?id=c86aa5dc48f4b29e2acedb01e88cee08b83df1f0643b2b5159a2b5392a9acb64",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "An office romance cost Accenture\u2019s Americas CEO his job\u2014and millions in stock awards",
-    "u": "https://finnhub.io/api/news?id=963b6e32b367e29fdd699fa212fe7443b032316c3f74ab663b362fd3a6124a03",
+    "h": "Accenture vs. Oracle: Which Stock Is a Better Buy for 2027?",
+    "u": "https://finnhub.io/api/news?id=eae00af6ec21f4ec9703c661914e2e3f8509bf84f1550830fe86b07da965000e",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "AMD": [
    {
-    "h": "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March",
-    "u": "https://finnhub.io/api/news?id=42516dd6b2d112364c147b6b95d593676195b4710e54d5cb6f929859d32596ba",
+    "h": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+    "u": "https://finnhub.io/api/news?id=19915f4f7c0e08b4b37fef0971566e14d90c52ac14a975c57f7b003c7cc23e66",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Hewlett Packard Enterprise (HPE) Unveils Sovereign Cloud Push And New AI Infrastructure Tie Up",
-    "u": "https://finnhub.io/api/news?id=7629c617cbeabad2f9cc793a77a12323c2aafa64e463b1f0ed50cb89010e6348",
+    "h": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
+    "u": "https://finnhub.io/api/news?id=70687b139f861e976079f1b0184bb86c36563ec9b1f8b2458bd1d38864929f5e",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Warning for Nvidia: \u201cIf We Believe\u201d A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
-    "u": "https://finnhub.io/api/news?id=ed4679292d5925c108d72ce26fed63ce0cc72c1055c472a7ebf2ab14a573be4f",
+    "h": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
+    "u": "https://finnhub.io/api/news?id=1be1516062191f3de63f84571a1155c249e36c2dc706f8339260154014c91729",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "AMGN": [
    {
-    "h": "Will Board Appointment Change Tango Therapeutics Stock Narrative",
-    "u": "https://finnhub.io/api/news?id=e178a8b630586b872547be7138aeda08feb762f127e230b19af64559e1841942",
+    "h": "7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who\u2019s Right?",
+    "u": "https://finnhub.io/api/news?id=3d419b0415c7825b8d804e8d63ac446a16fea81447fe1dd681211d9daa9d2587",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "If You Invested $1000 in Amgen a Decade Ago, This is How Much It'd Be Worth Now",
-    "u": "https://finnhub.io/api/news?id=4e06c21b1333d45edcae9bfa49f8b420c486828260c6553efd0b5135df564908",
+    "h": "CRB Appoints Life Sciences Executive Kimball Hall to Board of Directors",
+    "u": "https://finnhub.io/api/news?id=75e0442a4d66dff60d56e84bf9892854e932125ad06d817817095c3317fbdd87",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "What Would A MariTide Setback Do To Amgen Stock?",
-    "u": "https://finnhub.io/api/news?id=903952f79af5413d5a17eb594bbd0d72a34b6dea24166eba9af7afe7071c2596",
-    "s": "Yahoo",
-    "d": "Dec 7"
+    "h": "Eupraxia: Initiating With A 'Sell' After Mixed Phase 2 Results For EP-104GI",
+    "u": "https://finnhub.io/api/news?id=2b1537303da9db31d84e7412e4265742272848460d8e49c33940b1e29069c66b",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
    }
   ],
   "AMH": [
@@ -1047,65 +1047,71 @@
   ],
   "AMP": [
    {
-    "h": "10 Dividend Growth Stocks: December 2026",
-    "u": "https://finnhub.io/api/news?id=593822a02bdee989566595ab5ddd05ce9b8950b8d5eb7871c816f1a5da63ed48",
-    "s": "SeekingAlpha",
-    "d": "Dec 7"
-   },
-   {
-    "h": "If You Invested $100 In Ameriprise Financial Stock 20 Years Ago, You Would Have This Much Today",
-    "u": "https://finnhub.io/api/news?id=720797879b9afbc0eef85fb9677c7a0583a38624a21af0f1a6b07b9887989e1b",
-    "s": "Benzinga",
-    "d": "Dec 3"
-   },
-   {
-    "h": "Review & Preview: Goodbye, November",
-    "u": "https://finnhub.io/api/news?id=1a948cd816027c8f913e83d91fb885524858cfcf841cecfa65876812e8443041",
-    "s": "Yahoo",
-    "d": "Dec 1"
-   }
-  ],
-  "AMZN": [
-   {
-    "h": "Amazon favored to build UK\u2019s biggest data center in Teesside- ITV",
-    "u": "https://finnhub.io/api/news?id=dfeed7dbd411d69ea0807dd9823e88c90c6f164118e3cc043140b34e660ac951",
+    "h": "3 Dividend Stocks For Reliable Passive Income In 2026",
+    "u": "https://finnhub.io/api/news?id=d669096f738176cd1e98663954e9745720c519cc682bd008078a87d08dca747e",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
-    "u": "https://finnhub.io/api/news?id=a3e62a14f1b0abdd70ae6174ec68dfe0214e6cbd88f57cac6adee97a8bff42ae",
+    "h": "Ameriprise Financial Earns Newsweek Recognition for Exceptional Customer Service",
+    "u": "https://finnhub.io/api/news?id=448b2b3d961e4aa103cd406f634b690745bbb6fa304f631deef22f09115dbf5c",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Wall Street is sorting the AI trade by who can pay for it",
-    "u": "https://finnhub.io/api/news?id=dc972c25a0afcb8b2b022e73f5f9838a37dca66eb2214c8ec9e37aadcc68c022",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   }
-  ],
-  "ARE": [
-   {
-    "h": "Alexandria Real Estate Equities, Inc. Refreshes and Extends Its $500 Million Common Stock Repurchase Program",
-    "u": "https://finnhub.io/api/news?id=ffafc1adce2760e69af99df04ea48d514e7c0299abf98d624f66eb90de5b1af9",
-    "s": "Fintel",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Alexandria Real Estate Equities, Inc. Declares Cash Dividend of $0.72 per Common Share for 4Q26",
-    "u": "https://finnhub.io/api/news?id=393a1ad45dc4d5fda40ddc3f79db38fb0e922dfc642418f9ed4f88550726558e",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Alexandria Real Estate: The Fortress Of Cards",
-    "u": "https://finnhub.io/api/news?id=292cb932a5b5dcde697df51ae487f90c40bef171a94da3215bf8041cb0c2b0d6",
+    "h": "10 Dividend Growth Stocks: December 2026",
+    "u": "https://finnhub.io/api/news?id=593822a02bdee989566595ab5ddd05ce9b8950b8d5eb7871c816f1a5da63ed48",
     "s": "SeekingAlpha",
     "d": "Dec 7"
    }
   ],
+  "AMZN": [
+   {
+    "h": "Asian stocks mostly rise after two-day drop but AI worries linger",
+    "u": "https://finnhub.io/api/news?id=a846bd329c90ed26e3f7992720885bf3a7d2ccbb5d27aeee71582c99332786e7",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Amazon.com (AMZN), What Is Behind The Fresh Attention?",
+    "u": "https://finnhub.io/api/news?id=418956ce61bd62fbadcae7a86544024ef978b72e5ed9b38f9d73d71e3493ece2",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Billionaires Are Quietly Buying These 5 AI Stocks With a Little-Known Options Trick",
+    "u": "https://finnhub.io/api/news?id=25e31ab4f1cd56c28863e17b754c84628b87c72365db0d089ba4a8602c243134",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   }
+  ],
+  "APP": [
+   {
+    "h": "Stifel\u2019s $550 Target Says AppLovin\u2019s Selloff Went Too Far. A Short Seller Disagrees",
+    "u": "https://finnhub.io/api/news?id=0b9972a40cb4b48ec70eb989e3d1ab950a13a274dac9edd55d849e6620ea3e51",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: \u201cA New Period of Prosperity\u201d",
+    "u": "https://finnhub.io/api/news?id=987f4784fca1a176744455e8df07621749ee371ffffecf96a987cfc18494ce97",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "S&P 500 Top Movers Today: Charter and AppLovin Lead Gains",
+    "u": "https://finnhub.io/api/news?id=03b2a194ea8efb323b02820a4a8b16fa09701cc9aea55f17bf7eab5087709913",
+    "s": "ChartMill",
+    "d": "Dec 8"
+   }
+  ],
   "ARGX": [
+   {
+    "h": "ValuEngine Weekly Market Commentary",
+    "u": "https://finnhub.io/api/news?id=4d489763f201a50659afc04e9d2893cd07a3d678edf2ea3ef4ee9fe42653db00",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
    {
     "h": "Argenx Stocks Soar 15.9% as Empasiprubart Beats IVIg in Phase 3",
     "u": "https://finnhub.io/api/news?id=184097316a9e89e7fb04910ce41d035fe2293ccff530206d4adf6ccd490e558d",
@@ -1117,15 +1123,15 @@
     "u": "https://finnhub.io/api/news?id=0466c71f579dd42485d92c427ae2ca59db12f89951ceeee52c8a08f5a2ea4e99",
     "s": "Yahoo",
     "d": "Dec 3"
-   },
-   {
-    "h": "European Equities Traded in the US as American Depositary Receipts Edge Higher in Thursday Trading",
-    "u": "https://finnhub.io/api/news?id=b352ba600fb3e3995ae965d4bc729588b311de50cbf193b5c2f2a426f2d2c9fe",
-    "s": "Yahoo",
-    "d": "Dec 3"
    }
   ],
   "ARMK": [
+   {
+    "h": "Goldman Sachs Mid Cap Growth Fund Q3 2026 Performance Update",
+    "u": "https://finnhub.io/api/news?id=d2204409b699603fb5d9b65e79eb2ec707b9935852e08316a0774805a42a4f34",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
    {
     "h": "Cintas Fell 2% on the FTC\u2019s Suit. UniFirst Has a $310-a-Share Deal at Stake",
     "u": "https://finnhub.io/api/news?id=e24257d2ef2a361d7f901fdb41569cbbb45641b9b1951b279a6da50074df5ae7",
@@ -1137,72 +1143,66 @@
     "u": "https://finnhub.io/api/news?id=edfe11ea53d2a38d2f5a138f87eb03990462788565858243c98535404c198ab5",
     "s": "Yahoo",
     "d": "Dec 2"
-   },
-   {
-    "h": "Aramark Receives Top Honors in Extel\u2019s Institutional Investor Rankings",
-    "u": "https://finnhub.io/api/news?id=22e129e23900153c4e2e3fe24f13ab941e112f74f0d71582ef6f0d2fdecbbcb7",
-    "s": "Yahoo",
-    "d": "Dec 2"
    }
   ],
   "ASML": [
    {
-    "h": "Memory Prices Could Fall in 2028, but These Two Chip Equipment Stocks Could Keep Growing",
-    "u": "https://finnhub.io/api/news?id=9b1795fd98d66378bf8f359dcb17d3549f227b9d8aee5350709de0a2ff3d2d31",
+    "h": "46% Upside for Applied Materials? New Street Thinks So, and Here\u2019s How",
+    "u": "https://finnhub.io/api/news?id=604956a1aed30779c782b86e49ce60a6f34fa6ea3e4c8fac4347cf99b8a4872f",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Bernstein Says Micron\u2019s DRAM Is Trending Less Favorably. Lam Research Got 16% of Its Fiscal 2026 Revenue From Micron",
-    "u": "https://finnhub.io/api/news?id=711c5c3fd6e46cb1399a7b38129658e1723cd730dda26ceddf8e36800e2d3581",
+    "h": "Wall Street Highlights 3 Chip Stocks Despite AI Fears",
+    "u": "https://finnhub.io/api/news?id=fa6fd3b85ecfc366549aa22b18a978f57c5b2899ba024193441b906bf6645b32",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Currency, Not the Stocks, Left EFA Holders $118,770 Behind Its Hedged Twin on $300,000 Over Five Years",
-    "u": "https://finnhub.io/api/news?id=e9b802cad8e4e166c68ab7278ec5a570c9dfd6774d27407cf1b5b400a37c9f3f",
+    "h": "ASML Stocks Rise 0.77% as Congress Targets Its China Servicing in the MATCH Act",
+    "u": "https://finnhub.io/api/news?id=1baf28f9ede78e77c90624695aab909052aefcf3eb24dc6f108cfad880ea4e90",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "AVGO": [
    {
-    "h": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-    "u": "https://finnhub.io/api/news?id=1a92951964e34c42fc8d2aa660a27042ed6b899eec18e82fe6bde5e7e62d78a6",
+    "h": "Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments",
+    "u": "https://finnhub.io/api/news?id=ef09cd7ce4c196d3312aaf39763cbecf8e3ac7fd0f3cbb285d422e4d11c0f5ab",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-    "u": "https://finnhub.io/api/news?id=ecd7c5fb8b4ae0218041cd0c0f64ccf6e9eed991df82f83cf1653d8fbd671fa8",
+    "h": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+    "u": "https://finnhub.io/api/news?id=3f842e09c235a5b884bd295bcc9f5b0abfee114b6a6f875886cb8c3adc8d21c9",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later",
-    "u": "https://finnhub.io/api/news?id=0c5e7e57296bcd2e306cfd1f486b9564e901dac2f313e121b5c05b14434a2ca6",
+    "h": "A Tech Stock Rally Is Boosting the Market",
+    "u": "https://finnhub.io/api/news?id=1a5a0c0ab4e40aae0abcff00cb8ce79328629072193f1b0341174f0d47dc4c1e",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "AZO": [
    {
-    "h": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-    "u": "https://finnhub.io/api/news?id=4dc5889645c38f9009a8a68aa0e2026f0855550140710ae862d44cc32ff86d38",
+    "h": "AutoZone, Inc. Q1 2027 Earnings Call Summary",
+    "u": "https://finnhub.io/api/news?id=35bfcdba2a06536aa0a7b24a0ff1b950a8687d2b6c9c36a762507798de00e1e1",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "S&P 500 Third-Quarter Earnings Growth Holds Above Forecasts, Oppenheimer Says",
-    "u": "https://finnhub.io/api/news?id=4329a1da4f56c36f2549708e8ea97d0623c048ef8eca60c94d8a42d24e3c070e",
+    "h": "AutoZone: 3 Key Takeaways for Long-Term Investors",
+    "u": "https://finnhub.io/api/news?id=5347160644173aca1a053753f8954974533a835def04660b7b96c46d6022566c",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Earnings Volatility Watch: Broadcom Tests The AI Trade, But 5 Stocks Are Priced Fo Bigger Swings This Week",
-    "u": "https://finnhub.io/api/news?id=90749ae059e5655bf8e487614bc85fb80df22436a8f991651b6f44da76807e27",
-    "s": "Benzinga",
-    "d": "Dec 6"
+    "h": "AutoZone (AZO) Q1 2027 Earnings Call Transcript",
+    "u": "https://finnhub.io/api/news?id=08f2adda01bf1e668c2a4eb99890f0a9a4356d023eeed1ac4b436c597c98acfd",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "BBIO": [
@@ -1227,6 +1227,12 @@
   ],
   "BJ": [
    {
+    "h": "Can Target Gain Early Ground in the Rise of Agentic Commerce?",
+    "u": "https://finnhub.io/api/news?id=298146817270cb3b385fd6c1bbe236a79948e24a6b989c534a062d3a86e51a60",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
     "h": "3 Consumer Staples Stocks With Pricing Power As Inflation Stays Sticky",
     "u": "https://finnhub.io/api/news?id=db7f2e7ea137bda1af4e922adc4454a51e4a8d8965138d7e64dbc6eab9636cd5",
     "s": "Yahoo",
@@ -1237,15 +1243,15 @@
     "u": "https://finnhub.io/api/news?id=b5decbd9db454a53bbfcfc3ee9886c9be38ce40930e8eb33f086a1c696593e6d",
     "s": "Yahoo",
     "d": "Dec 7"
-   },
-   {
-    "h": "Costco's Q1 Comparable Sales Improve 11% as Demand Gains Strength",
-    "u": "https://finnhub.io/api/news?id=b63ef5ce6f032da4dc17dd259b89f9f0dafbf457e6d22ec2ac87d03aebed9a4c",
-    "s": "Yahoo",
-    "d": "Dec 7"
    }
   ],
   "BNPQF": [
+   {
+    "h": "Transaction in Own Shares",
+    "u": "https://finnhub.io/api/news?id=028eb458751fefd723966ca1923307acbca9eb63dd8f5660335e6026795e566c",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
    {
     "h": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
     "u": "https://finnhub.io/api/news?id=4918b61dec1e8ccc1b0433c6ce7fc9efd0e105f23e3b17bb66b2031b7a49d963",
@@ -1257,380 +1263,346 @@
     "u": "https://finnhub.io/api/news?id=4f3ad502d91318de6be828b62d1634a6aa73477b4bc53f4702cbb19450ee1936",
     "s": "Yahoo",
     "d": "Dec 7"
+   }
+  ],
+  "C": [
+   {
+    "h": "Citi Revises Oracle Stock Price Target for 2027",
+    "u": "https://finnhub.io/api/news?id=f5f37ab271917a9146b018acd9b1ce76990441df5636d127bc8be540120cd2af",
+    "s": "Yahoo",
+    "d": "Dec 8"
    },
    {
-    "h": "Verizon $8 Billion Deal Spree May Be a Smarter Bet Than Wall Street First Thought",
-    "u": "https://finnhub.io/api/news?id=a26af43439f062a5d3f60cadc9d32655378bd0407511a6be3582eaf065df0d71",
+    "h": "Citigroup (C) Taps Prashant Kapahi As AI Card Push Picks Up",
+    "u": "https://finnhub.io/api/news?id=fab86e5b59a83092e572d8628503857c667c73742467f9796e4451d2efcfe7d0",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
+   },
+   {
+    "h": "BKV Stock Just Lost a Third of Its Value on a $2 Billion Deal",
+    "u": "https://finnhub.io/api/news?id=2db04546a22b08372045213285f7efdd537637d2924d3d8454d4d21e1e63390f",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "CACI": [
    {
-    "h": "CACI-Developed Electronic Warfare System Earns Aviation Week Laureate Award",
-    "u": "https://finnhub.io/api/news?id=c08762a1693512a2c140e62a924d441def3257533300a6db41adfdcb38692fd8",
+    "h": "Can CACI Stock Repeat Its Last Five Years?",
+    "u": "https://finnhub.io/api/news?id=6312f3e176a3ca0936f563daa7d698f06e2ad181ff78aa89e0dc78b22acb7804",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Raised Guidance Might Change The Case For Investing In CACI Stock (CACI)",
-    "u": "https://finnhub.io/api/news?id=323eabada8eb4f0e140efe5fc02c308b9796363502b2250d39bd29f789b39e98",
+    "h": "Strong Earnings and Positive FY27 Outlook Drive CACI International\u2019s (CACI) Outperformance",
+    "u": "https://finnhub.io/api/news?id=ccfe66273c8590c63a89ad9c8b63cf8004a8528e1b0ef09ad5188d6560b847d5",
     "s": "Yahoo",
-    "d": "Dec 4"
+    "d": "Dec 8"
    },
    {
-    "h": "Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push",
-    "u": "https://finnhub.io/api/news?id=3863cac427779dc10fdde24cc40717c3eda7697d6b1cd36ec9cd1970fea01ddb",
-    "s": "Yahoo",
-    "d": "Dec 3"
+    "h": "Top 3 Industrials Stocks That May Keep You Up At Night This Month",
+    "u": "https://finnhub.io/api/news?id=a7c429cec343d4e32c6d59df50e452a496b8525cff6500cfe731907232aafcd7",
+    "s": "Benzinga",
+    "d": "Dec 8"
    }
   ],
   "CDW": [
+   {
+    "h": "Nebius: 0.7x Backlog Is Ridiculous",
+    "u": "https://finnhub.io/api/news?id=3fc518ff89966ef350778eb2e196ea87205098828b430883dbc49d429b8e475e",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Morgan Stanley Maintains Overweight on CDW, Raises Price Target to $205",
+    "u": "https://finnhub.io/api/news?id=43a984d78b4e1a4ec33e52ef07cd004f253696e7661c3adf04811dc456ad1fc8",
+    "s": "Benzinga",
+    "d": "Dec 7"
+   },
    {
     "h": "Why Is CDW (CDW) Up 14.4% Since Last Earnings Report?",
     "u": "https://finnhub.io/api/news?id=227083af2c63a83864010cbd48808b652e534b83f24cb32dcfea5df2d014ffba",
     "s": "Yahoo",
     "d": "Dec 4"
-   },
-   {
-    "h": "Is Buying CDW Stock At A High A Mistake?",
-    "u": "https://finnhub.io/api/news?id=af9d35ebd3e4965ac89b2926b57590c51055c63cb77f3c546cfdd4ad132db819",
-    "s": "Yahoo",
-    "d": "Dec 3"
-   },
-   {
-    "h": "Nebius Group Stock Is Surging Thursday: What's Going On?",
-    "u": "https://finnhub.io/api/news?id=9da396c6b673cf3a9a02272e6174b7c1803906054d1b1a8fcfec568d9baf971d",
-    "s": "Benzinga",
-    "d": "Dec 3"
-   }
-  ],
-  "CMBS": [
-   {
-    "h": "Why Income Is Becoming A More Important Driver Of Bond Returns",
-    "u": "https://finnhub.io/api/news?id=fc2c01c3e6be58aa9c953567389dd0980e8176c2abfd586f4e8dedb957aaee1c",
-    "s": "SeekingAlpha",
-    "d": "Dec 7"
    }
   ],
   "CMCSA": [
    {
-    "h": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
-    "u": "https://finnhub.io/api/news?id=2faa6cb61932d26dd706bf8bdaba709fc922447dbc2e269b42071ab9fc7f7793",
+    "h": "Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street",
+    "u": "https://finnhub.io/api/news?id=6abf02a9018f4d0acf65ce7e9c3c64f10e2b76d1ef16c56f064bba73ce88be96",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "S&P 500 Most-Active Stocks on Dec. 7: Ford Leads Volume",
-    "u": "https://finnhub.io/api/news?id=2b28cd9afc6f7c108f18e2b4a79a16c21cc5bd387c8cc5688e1255633a707409",
+    "h": "S&P 500 Top Movers Today: Charter and AppLovin Lead Gains",
+    "u": "https://finnhub.io/api/news?id=03b2a194ea8efb323b02820a4a8b16fa09701cc9aea55f17bf7eab5087709913",
     "s": "ChartMill",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Comcast Corporation (CMCSA) Presents at UBS Global Media and Communications Conference Transcript",
-    "u": "https://finnhub.io/api/news?id=af50e07efeafa02a2f92c3b233ee576ff117efcf549a2cc4fcfd124baf3983f7",
-    "s": "SeekingAlpha",
-    "d": "Dec 7"
+    "h": "AT&T Stock Is Down, Charter Is Up. Cable Isn\u2019t as \u2018Broken\u2019 as Feared.",
+    "u": "https://finnhub.io/api/news?id=5360887869b7ccba70c843ca9f1c0196c8f9c1844180abe51fe72c9880ea77a7",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "CMI": [
    {
-    "h": "Penske adds Cummins X15N natural gas trucks to lease fleet",
-    "u": "https://finnhub.io/api/news?id=902e7fef1367e6734e85db88e5db3201abf865ba04380a5341cf7ffaebce02b2",
+    "h": "Cummins: 3 Key Takeaways for Long-Term Investors",
+    "u": "https://finnhub.io/api/news?id=79e47a4fb0d6db1b3260a44eced09bcef035810c7fa2193ed62036c0445b0e25",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "3 Industrial Dividend Stocks Cashing In on Data Centers, Aerospace and Factory Automation",
-    "u": "https://finnhub.io/api/news?id=909390896d2d5a306c962e99b8c84fe231a1f803c4d08e066e83079bec2e6ee1",
+    "h": "Musk Says Some Called Tesla\u2019s Semi \u201cImpossible.\u201d Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
+    "u": "https://finnhub.io/api/news?id=9695d33c8544781316a84696018cd2b63a3b350c891e4da1c9b2085a2479251c",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Clean Energy Fuels to Provide Renewable Natural Gas and Nationwide Fuelling Access for Penske Truck Leasing Customers",
-    "u": "https://finnhub.io/api/news?id=ef5cdd30f45f1e9c3d971727aa581f9d98af46086ce6219502c2f210788b3bc0",
+    "h": "BAIC FOTON Delivers Over 10,000 AUMARK Light-Duty Trucks, Marking a Major Milestone in Indonesia",
+    "u": "https://finnhub.io/api/news?id=4fefdfd3cc5e4434db787738e5cb5376e08772d2c0520b20aaf3a473fd921d94",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "COST": [
    {
-    "h": "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, \u2018I\u2019m Never Going to Sell a Share.\u2019 Costco Just Paid Holders a $30",
-    "u": "https://finnhub.io/api/news?id=a32b25dc125c6d418b90204ec7c4f34d3ebe97fe87d4bfa1e56a9bb8c9884993",
+    "h": "Retail Stock Rally Could End as Shoppers Pull Back on Credit Cards Heading Into the Holidays",
+    "u": "https://finnhub.io/api/news?id=73d1475e884eac1b6800f2726a9b871bcd2f7edfe534f616ab402b5a979bbaa1",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Money expert warns Costco shoppers about a big-ticket purchase",
-    "u": "https://finnhub.io/api/news?id=cbefed06a732e688269ddb96708599ded017982744b22730ef909f434fb1df27",
+    "h": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
+    "u": "https://finnhub.io/api/news?id=bc542373ed9cfbecb15fb62f3ed2e6e07bba383071ab62f9e2949009aa20c1b1",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Costco Hot Dog Combo vs. AI: Retailer Made More From One Item than Leading European AI Company",
-    "u": "https://finnhub.io/api/news?id=df0fdf111de89bb8220a14838e65cce79b565a7ddfd3acab318a6a2118522268",
+    "h": "Billionaire Richard Chilton\u2019s Chilton Investment Has 32% of Its $3.9 Billion Portfolio in Just 5 Stocks, Led by Microsoft, Costco and Republic Services",
+    "u": "https://finnhub.io/api/news?id=5a589fb734cd0d5a25ce904210fb3d0071067c0a1c8917dc9079291d5d6b292b",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "CSCO": [
    {
-    "h": "Wall Street is sorting the AI trade by who can pay for it",
-    "u": "https://finnhub.io/api/news?id=dc972c25a0afcb8b2b022e73f5f9838a37dca66eb2214c8ec9e37aadcc68c022",
+    "h": "Asian stocks mostly rise after two-day drop but AI worries linger",
+    "u": "https://finnhub.io/api/news?id=a846bd329c90ed26e3f7992720885bf3a7d2ccbb5d27aeee71582c99332786e7",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
-    "u": "https://finnhub.io/api/news?id=ab769bf3cf5a761e533123fbd5c4050a15b75c974b925fef9af8c97581671b6a",
+    "h": "Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments",
+    "u": "https://finnhub.io/api/news?id=ef09cd7ce4c196d3312aaf39763cbecf8e3ac7fd0f3cbb285d422e4d11c0f5ab",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Cybersecurity vs quantum computing: which sector offers better value",
-    "u": "https://finnhub.io/api/news?id=f9429991a8df8cae23e00046162ad4f16c46700d8c940139340ab2b0e2821fd5",
-    "s": "Yahoo",
-    "d": "Dec 7"
+    "h": "Dow Jones Gainers Today Led by IBM, Cisco, Microsoft and Amazon",
+    "u": "https://finnhub.io/api/news?id=daf017a3e4626c7edb4ae6645004c134b8b823d035a686007d05ae267c700d3b",
+    "s": "ChartMill",
+    "d": "Dec 8"
    }
   ],
   "CSGP": [
+   {
+    "h": "Canada\u2019s Industrial Recovery Accelerates, With Net Absorption Set to Reach 36 Million Square Feet in 2027",
+    "u": "https://finnhub.io/api/news?id=5cda97412bc42c7644fd33b42055579e95b78865d517edd541d6946c7de4346d",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "CoStar Group Announces Adoption of the CoStar Platform by Avison Young France",
+    "u": "https://finnhub.io/api/news?id=002f5c19873cf922c16dd30c842c4e370e5f430091b9a7192373f706ae38f453",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
    {
     "h": "CoStar Data Shows Midlands Accounting for Two Thirds of UK Big-Box Take-Up in 2026",
     "u": "https://finnhub.io/api/news?id=9c3099e33ae83bb5202fde829f9c4b92de15923365d48196f8088c0309d3e60a",
     "s": "Yahoo",
     "d": "Dec 4"
-   },
-   {
-    "h": "Canada\u2019s Multifamily Vacancy Expected to Reach 5.3% in 2027 as New Supply Outpaces Demand",
-    "u": "https://finnhub.io/api/news?id=cc84276fc95afd19679de50d7cc64bce426eec7a33ca4cece631ab20f93b3d01",
-    "s": "Yahoo",
-    "d": "Dec 3"
-   },
-   {
-    "h": "Apartments.com Releases Multifamily Rent Growth Report for November 2026",
-    "u": "https://finnhub.io/api/news?id=96f61e2b8e877cf8f83fa4ffede849927e159f4b0a7bac68246947718313b85c",
-    "s": "Yahoo",
-    "d": "Dec 2"
    }
   ],
   "CVS": [
    {
-    "h": "EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company",
-    "u": "https://finnhub.io/api/news?id=1879a12b1c67455bb0ef915cff45d4cb93dab70282ec9442d8872d5ff51e5955",
+    "h": "Aetna Makes it Easier for Families to Navigate Autism Care and Aims to Reduce Costs",
+    "u": "https://finnhub.io/api/news?id=5a040a10217ae59c91559aa05121aba4e50afe990e56944819f3510e7fcb85cb",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Forget Big Pharma. These 3 Health Care Dividend Growers Stand Out for 2027",
-    "u": "https://finnhub.io/api/news?id=13e8a0e78e502d8fc01da5572ab7d7880f535425579693c950bca59ce623333b",
+    "h": "Is Cheap CVS Health Stock Right For Your Portfolio?",
+    "u": "https://finnhub.io/api/news?id=1e75ebb3c399713ea639936a71ce7f7791a615e04e8fae1936ee8a7c291ca421",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "CVS Pharmacy\u00ae and MinuteClinic\u00ae remind consumers it's not too late to get a flu shot this season",
-    "u": "https://finnhub.io/api/news?id=8e476f1c81172190357f3e62d2002a7f7efc49ede9fb6f3db3a744acabcfb41f",
+    "h": "Is CVS Stock a Hold on Its Higher EPS and Operating Cash Flow Targets?",
+    "u": "https://finnhub.io/api/news?id=801b130e67b1be7685c9eb6267e9176614d3aff64e8995183fc2508cfa9def75",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
-  "DDOG": [
+  "CVX": [
    {
-    "h": "George Soros, Cathie Wood and Another Famous Investor Own Datadog. Here\u2019s Who Bought Recently",
-    "u": "https://finnhub.io/api/news?id=f0cdfed3e0c0e77276627b17deaece6187031e8c4b4f902b3682a2e3ec6eb32d",
+    "h": "Sector Update: Energy Stocks Rise Late Afternoon",
+    "u": "https://finnhub.io/api/news?id=61acc11b6efef9804cf7dc2538981175e80c7c37515d6d501e96310acd9dbb1e",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
-    "u": "https://finnhub.io/api/news?id=8e111bf0b983d83e89581d7907fc61a48ae066e175e5e9f54f964e74921a4df3",
+    "h": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
+    "u": "https://finnhub.io/api/news?id=548f2a707f2c291cca51e25efd0920c32af9fbf19266bd5594055d2ea9d3a3b5",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Workday Stock And Other Cash Rich Software Names If The Fed Pauses",
-    "u": "https://finnhub.io/api/news?id=3a3fbb65c986fbf8bdfe3dcdb1dfb8613bdede003a9a6d8b49afc7fdadcf6dc4",
+    "h": "Chevron CEO sees 'decades' of opportunity ahead for American shale",
+    "u": "https://finnhub.io/api/news?id=7a72f92258210adac61da33c7cd96583562ada5cd525067bf29f9be92bd9e437",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "DIS": [
    {
-    "h": "Stock Market Today: Dow Falls, Nasdaq Dives As Value Runs Ahead Of Growth; Best Buy Tests Entry (Live Coverage)",
-    "u": "https://finnhub.io/api/news?id=9a662a42c425cb3cfdc556cdc58bbece35337490a7636a362c00cc70320fe28c",
+    "h": "What Is Walt Disney Stock's Biggest Opportunity?",
+    "u": "https://finnhub.io/api/news?id=03fab534ad11142d55a4c5c6cf78b1c23d445265454084630e77a667a52bb54b",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Walt Disney (DIS) Is Up 2.19% in One Week: What You Should Know",
-    "u": "https://finnhub.io/api/news?id=ba787610baa4da151e61c678b412ca139a62e43b7dc27a8c3e346cf7055f8bf0",
+    "h": "The New York Times Builds Lifestyle Portfolio With Letterboxd Deal",
+    "u": "https://finnhub.io/api/news?id=40ca991d77c1378e72f233d7267b70bda35b50b72f422cae6a7304531d7be875",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Disney (DIS) Upgraded to Buy: Here's Why",
-    "u": "https://finnhub.io/api/news?id=c10e73e79d7ecfa13bbbac9ac4dbd888f1607de1801a89bc54e4cd037f7fc1dc",
+    "h": "Are Consumer Discretionary Stocks Lagging  Covista Inc. (CVSA) This Year?",
+    "u": "https://finnhub.io/api/news?id=995b23ae9e067877fb6ccc11c1a5551b84cbc37d3e9dec18e09ef63a1fc9f203",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "DUK": [
    {
-    "h": "Nuclear Power Market Forecast to Grow from $45.70 Billion (2026) to $76.29 Billion by 2035, Profiling Dominion Energy, Duke Energy, Engie, Rosatom & Other Key P",
-    "u": "https://finnhub.io/api/news?id=fbfe779bc9b70a94a97f682b62f77c55b8058f6b170041e8a85299319d5f3b15",
+    "h": "A stronger grid, one upgrade at a time: Duke Energy Florida recaps 2026 reliability improvements",
+    "u": "https://finnhub.io/api/news?id=9bf9698cd89e441c7049e7afbf7dc36eb3cba7b8a88d3574a5d0088612a13539",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Better Dividend Stock for Retirees: Duke Energy vs. Bright Horizon Energy",
-    "u": "https://finnhub.io/api/news?id=65ca5a6945f4aab71e60006195612c2a28b9a7dfecef545c9bf886d0fdf68474",
+    "h": "Duke Energy Ohio & Kentucky share six simple ways to save energy and money during the holidays",
+    "u": "https://finnhub.io/api/news?id=ff22ef0fa30938c7e328e99cebca35d1b1505fe0f30a1792569357852046d270",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "How Many Shares of Southern Company, Duke Energy or Xcel Energy Pay $1,000 a Month in Dividends?",
-    "u": "https://finnhub.io/api/news?id=c4cce2b3af4985e18adf71914b90695ad694fbbb9df3ea0ac534fc21440187ac",
+    "h": "4 High-Yield Utility Stocks With Dividends Safe Enough for Retirees",
+    "u": "https://finnhub.io/api/news?id=3d26067cc53bbaf0ab2b732fc5dfded9b6aac3d66272e652d83102cd8e132e20",
     "s": "Yahoo",
-    "d": "Dec 6"
+    "d": "Dec 8"
    }
   ],
-  "EL": [
+  "EOG": [
    {
-    "h": "The Est\u00e9e Lauder Companies Inc. Enters Into Aircraft Time Sharing Agreement",
-    "u": "https://finnhub.io/api/news?id=05037726035bf01df8fc09e45c31decdc3aa12e7e5dd32e77b0ceb903185212c",
-    "s": "Fintel",
+    "h": "Market Outlook 2027: Forces Shaping The Next Frontier",
+    "u": "https://finnhub.io/api/news?id=c93a58b24b6685f590f647828b87a673e2634af327d09f0c408429cafe8a923d",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Signal: Buy the Dip on This Energy Stock",
+    "u": "https://finnhub.io/api/news?id=b275464388b8d87f1e6fb857b574b27e722a0473a0917c2f52ca96cb7d1ac15b",
+    "s": "Yahoo",
     "d": "Dec 7"
    },
    {
-    "h": "The Toothpaste, Lipstick and Soap in Your Bathroom: $90,000 Across These 3 Beauty and Personal Care Stocks Pays More Than $1,900 a Year",
-    "u": "https://finnhub.io/api/news?id=7cb9fb42efc194f3a75d93472314e30392bb714ee2896ad45a93d68af69bf46b",
-    "s": "Yahoo",
-    "d": "Dec 6"
-   },
-   {
-    "h": "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
-    "u": "https://finnhub.io/api/news?id=c429bc569502b79f9077138443640d532c09b90dd88f50569710943d15a5a6ba",
-    "s": "Yahoo",
-    "d": "Dec 6"
+    "h": "10 Dividend Growth Stocks: December 2026",
+    "u": "https://finnhub.io/api/news?id=593822a02bdee989566595ab5ddd05ce9b8950b8d5eb7871c816f1a5da63ed48",
+    "s": "SeekingAlpha",
+    "d": "Dec 7"
    }
   ],
   "ETN": [
    {
-    "h": "Dana Prices $1.7 Billion Senior Notes Offering",
-    "u": "https://finnhub.io/api/news?id=94c097ab559874653012840b0be93f5c203946c6e4f24eb27ddbc2089bc6aac4",
+    "h": "Data Center Infrastructure Management (DCIM) Market Forecast to Grow from $3.62 Billion (2026) to $5.12 Billion by 2032, Profiling ABB, Eaton, Schneider Electri",
+    "u": "https://finnhub.io/api/news?id=ecf8ed3473211badfde3737e420b4867a06199a60bcead748f09f869e40090e4",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Allegion Appoints Louis V. Pinkham to Board of Directors",
-    "u": "https://finnhub.io/api/news?id=6e38ccf5a2b0d29a9cf5b70f6af741fe223dfbed6a596e5ac7a78ec7dd7ada5b",
+    "h": "Data Center Power Market Forecast to Grow from $22.08 Billion (2026) to $38.92 Billion by 2032, Profiling ABB, Eaton, Schneider Electric, Vertiv & 20 Other Key ",
+    "u": "https://finnhub.io/api/news?id=4118c1cb12c79703f1cb1099afe751aa99ae0b9cdbbe2996387b5d972ff41cb6",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Dana Stockholders Approve Combination with Eaton's Mobility Business",
-    "u": "https://finnhub.io/api/news?id=dd3404f95e44901835805e78bdd2c6b336b7a9bb1632e07564e73da2bb959b9b",
+    "h": "Eaton-Led Consortium Secures UK Government Funding to Reduce the Carbon Footprint of Air Travel with Novel Hydrogen Fuel Pumping Technology Development",
+    "u": "https://finnhub.io/api/news?id=38f546be40486b3cce869441fea113bf66e242e17efc963dae41b8035df81899",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "FISV": [
    {
-    "h": "Small Business Sales Extend Growth Streak in November on Higher Tickets, Even as Foot Traffic Slows",
-    "u": "https://finnhub.io/api/news?id=b86200a12484a65d2ecbbb79e786d7366c13ea271e856a15ee2838697e7fb50e",
-    "s": "Yahoo",
-    "d": "Dec 4"
-   },
-   {
-    "h": "Cantor Fitzgerald Maintains Neutral on Fiserv, Lowers Price Target to $57",
-    "u": "https://finnhub.io/api/news?id=e25b835e7d0136c4962b62b7db7ce993a0fa924a1c0bcaf84b145bbaaa44be5c",
-    "s": "Benzinga",
-    "d": "Dec 4"
-   },
-   {
-    "h": "S&P 500 Top Movers: Cybersecurity Gains Lead Dec. 3, 2026 Session",
-    "u": "https://finnhub.io/api/news?id=a94da50cfed7886a29abbb1da3d6f60ef6d011c921516a5a54890327a5d5d77b",
+    "h": "S&P 500 Top Movers Today: Charter and AppLovin Lead Gains",
+    "u": "https://finnhub.io/api/news?id=03b2a194ea8efb323b02820a4a8b16fa09701cc9aea55f17bf7eab5087709913",
     "s": "ChartMill",
-    "d": "Dec 3"
-   }
-  ],
-  "FOXA": [
-   {
-    "h": "Netflix Is One of Three Final Bidders for the World Cup. FIFA Wants $2 Billion for 2030",
-    "u": "https://finnhub.io/api/news?id=1c84ee12a655c7dcac2491ff151206859f392fe6c761346863ccbe7a37247b1f",
-    "s": "Yahoo",
-    "d": "Dec 2"
+    "d": "Dec 8"
    },
    {
-    "h": "Why Is Fox (FOXA) Up 1.4% Since Last Earnings Report?",
-    "u": "https://finnhub.io/api/news?id=02fd27a30cba84827c49dbe833d15faadc0963903dc8e8a1a3d12eca46ef09af",
-    "s": "Yahoo",
-    "d": "Dec 2"
+    "h": "S&P 500 Top Movers: Gainers and Losers in Today's US Session",
+    "u": "https://finnhub.io/api/news?id=179958beb9b32e11b09267b87fc75b4b034fe1e41e96caf531dbcb3457980475",
+    "s": "ChartMill",
+    "d": "Dec 8"
    },
    {
-    "h": "Sen. Ron Johnson Says Politicians Deceived Americans About Social Security for Decades and the \u2018Lockbox\u2019 Was a Lie \u2013 \u2018Don\u2019t Let Them Get Away With It\u2019",
-    "u": "https://finnhub.io/api/news?id=1f00f3965d8e09daecd5cab7edc81c86220c042eebaac820353525879c8902f2",
-    "s": "Benzinga",
-    "d": "Dec 2"
-   }
-  ],
-  "GH": [
-   {
-    "h": "Guardant Health Highlights Depth of Breast Cancer Research with 29 Abstracts at the 2026 San Antonio Breast Cancer Symposium",
-    "u": "https://finnhub.io/api/news?id=8835f2d3d4d0d8143d279baff5c599d38ca6f589f682194bde2e45a79d21cc3b",
+    "h": "Fiserv speeds up Walmart payments",
+    "u": "https://finnhub.io/api/news?id=93b500947ecc85a3e0971f7fb4c89643f6b98bad06c8104806f230cd52bd9dd9",
     "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Is Guardant Health Stock Paying You Enough For The Swings?",
-    "u": "https://finnhub.io/api/news?id=85c02bc91d40701fe9af0902b15b2517e6b651a02b93b2103b460cc4b9156000",
-    "s": "Yahoo",
-    "d": "Dec 5"
-   },
-   {
-    "h": "Why Guardant Health Fans Might Look At 3 ETFs Now",
-    "u": "https://finnhub.io/api/news?id=de2ae5abf84c8c5dfc02133ae68a17b7e61898f2f1f398b4fad32ecada9d9ed3",
-    "s": "Yahoo",
-    "d": "Dec 3"
+    "d": "Dec 8"
    }
   ],
   "GOOGL": [
    {
-    "h": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
-    "u": "https://finnhub.io/api/news?id=a34e1beae670417a43d8ac40c4a29e537f916a974b7177159ce498088bc71e12",
+    "h": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+    "u": "https://finnhub.io/api/news?id=f7d096809b49ce94152fca5cc55865199631e97734fd30ab99ab16e3880f63dd",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Amazon favored to build UK\u2019s biggest data center in Teesside- ITV",
-    "u": "https://finnhub.io/api/news?id=dfeed7dbd411d69ea0807dd9823e88c90c6f164118e3cc043140b34e660ac951",
+    "h": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
+    "u": "https://finnhub.io/api/news?id=3fb15d0a502468f3af6aa1a1a63d1238b87247eb680bbc754d6127ba7ec7bc5b",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-    "u": "https://finnhub.io/api/news?id=b4cadb3c3b3836f762348af08d784c7af13441c88f2ac800d9774db31ed1e3d4",
+    "h": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft &",
+    "u": "https://finnhub.io/api/news?id=71571a0dc616bb859e517b091e6b83f0d037843129832b452ec11579e0e9bb76",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "HD": [
    {
-    "h": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)",
-    "u": "https://finnhub.io/api/news?id=e833ee31d23c7d10c5564aec9d3c05840890d32373bb50b2ca823f7551450494",
-    "s": "Yahoo",
-    "d": "Dec 7"
+    "h": "SiteOne Landscape Supply: Up 35%, But The Easy Money May Have Been Made (Rating Downgrade)",
+    "u": "https://finnhub.io/api/news?id=2ac7f60ddce2d58ff487c91451e7461c1479ccb170c6e2579548f7413869f9e4",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
    },
    {
-    "h": "Is Trending Stock The Home Depot, Inc. (HD) a Buy Now?",
-    "u": "https://finnhub.io/api/news?id=2740ed14f7f384b23db4e7face7bf5c5c09b654cb538193cff14861bbe5cae63",
+    "h": "Renters are outspending homeowners?! What to make of BofA's new data",
+    "u": "https://finnhub.io/api/news?id=3f25b953daf3dc934397a549b858f39665a9422afc0c905ed0c94475b2879289",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Is Home Depot Stock Ready For Another Year Of Slow Sales?",
-    "u": "https://finnhub.io/api/news?id=400cbe76b086f17066b14f639fdbc9af504faabfb755fd282317f35869b8e911",
+    "h": "7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who\u2019s Right?",
+    "u": "https://finnhub.io/api/news?id=3d419b0415c7825b8d804e8d63ac446a16fea81447fe1dd681211d9daa9d2587",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "HPQ": [
@@ -1639,6 +1611,26 @@
     "u": "https://finnhub.io/api/news?id=ea162afcc2d08e7f6ee1d665f83cb1c13cd13ce8ee3ca990338848aebca0b681",
     "s": "Yahoo",
     "d": "Dec 4"
+   }
+  ],
+  "IBM": [
+   {
+    "h": "Asian stocks mostly rise after two-day drop but AI worries linger",
+    "u": "https://finnhub.io/api/news?id=a846bd329c90ed26e3f7992720885bf3a7d2ccbb5d27aeee71582c99332786e7",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft &",
+    "u": "https://finnhub.io/api/news?id=71571a0dc616bb859e517b091e6b83f0d037843129832b452ec11579e0e9bb76",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Is the Market Overestimating Bitcoin\u2019s Quantum Risk? Claude AI Answers Anthony Pompliano",
+    "u": "https://finnhub.io/api/news?id=3306f478bbc2dc41c9560aae4dbe39a58e164bce1d6f8799bb6b0343a48dea0e",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "IBP": [
@@ -1651,82 +1643,82 @@
   ],
   "ICE": [
    {
-    "h": "U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week",
-    "u": "https://finnhub.io/api/news?id=5b6519bc0066abdbc02cc2b0c4511963b5f6a8869e8660cf95ff5417f15554e6",
+    "h": "NYSE owner wants a dollar that works when banks don't",
+    "u": "https://finnhub.io/api/news?id=215746125dd77183e95bb2e16938adcae89102c1ee1a211ae14b50eff69699f6",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "NYSE Arca Expands Market Access to 23/5 by Extending Trading Hours: NYSE Content Update",
-    "u": "https://finnhub.io/api/news?id=d8ed3c7b5066044a7999e97b3aca0ecbe231c30b451725e43b5de24466e465d2",
-    "s": "Yahoo",
-    "d": "Dec 7"
+    "h": "Intercontinental Exchange, Inc. (ICE) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+    "u": "https://finnhub.io/api/news?id=3782b0c9fd3ad6b2af6e172803505fb335f23a7e559f04dc80ce4138610ce700",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
    },
    {
-    "h": "NYSE Introduces Extended Trading Hours, Expanding Market Access for Global Investors",
-    "u": "https://finnhub.io/api/news?id=42ff2caeb28c5821e08dc76ef7ed1be2112efa40e6ec2a3f0bf405e44adce2b6",
+    "h": "Intercontinental Exchange To Accept USDC Stablecoin As Collateral",
+    "u": "https://finnhub.io/api/news?id=158ff90a92a48e7f402469095b0ec4710dd21ef4e24ca74709fd363feea01f85",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "INTC": [
    {
-    "h": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-    "u": "https://finnhub.io/api/news?id=a4548936b0530707de8383a3bd102f2b64ff7056887e83517cef50d64c6cca67",
+    "h": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
+    "u": "https://finnhub.io/api/news?id=8219a12bec127beb1fd192621592495e07ed323411a3e335de2f1389c80a2f1d",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
-    "u": "https://finnhub.io/api/news?id=508b3e01f1d2f5d36e8da1da588ac1144cca3e830eca98c6dc1d05a1e214eb36",
+    "h": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
+    "u": "https://finnhub.io/api/news?id=ad99e76ba51687bacbcaf8ee9977dba1f41ffc7e650ec6f28598ad243de4ae0d",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
-    "u": "https://finnhub.io/api/news?id=fdbe1a48f071a507df27372c380bf0f04bcbe8ff2e612554f75f5fcac6147d86",
+    "h": "\u2018It\u2019s like Tom Brady calling Raiders games\u2019: The conflict in government stock ownership",
+    "u": "https://finnhub.io/api/news?id=30f9ce14526e7302243f0d898f08fda8fa8b90467a688b677a712bcac4432bac",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "INTU": [
    {
-    "h": "Avalara Appoints Itai Jeczmien as Chief Product Officer to Accelerate Customer Value",
-    "u": "https://finnhub.io/api/news?id=78da0dfe42c702a2b51ee06a28eb5836ac0b6fd7f58354ff6d012bc5a6a9ccd1",
+    "h": "Why Intuit Stock Popped Today",
+    "u": "https://finnhub.io/api/news?id=b2308051b193990d22d0c7a18bd77e7914e0ba36bf4283eeab6b0ce986c16456",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Roper\u2019s 18.6x P/E Looks Cheap Until You Check the Second Quarter",
-    "u": "https://finnhub.io/api/news?id=c9de404af2401ad4033a4465b25da1d482bc90a5a78cbb53d5c45e578c526684",
+    "h": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+    "u": "https://finnhub.io/api/news?id=686ab9595034524918513fa30075c85bbbc38f5d702e446a3e2d6b33e3577350",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "10 Dividend Growth Stocks: December 2026",
-    "u": "https://finnhub.io/api/news?id=593822a02bdee989566595ab5ddd05ce9b8950b8d5eb7871c816f1a5da63ed48",
-    "s": "SeekingAlpha",
-    "d": "Dec 7"
+    "h": "Should Claude Plugin Expansion Require Action From Intuit (INTU) Investors?",
+    "u": "https://finnhub.io/api/news?id=1f28ea47944913d532cf722182483f5996469675503c74b602f671369d4382d5",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "ISRG": [
    {
-    "h": "LivaNova Advances Neuromodulation With Two FDA PMA Submissions",
-    "u": "https://finnhub.io/api/news?id=1b81c60b72fb64f8093ad2a0c594ea2bb45422eac9bc8ed1d1dd6aa08b288f07",
+    "h": "Inside J&J\u2019s Investor Day: Growing Pains, Robots, and a $100 Billion Pharma Business",
+    "u": "https://finnhub.io/api/news?id=d325e0a8a09c9715847c930216af51796304b9b276cbbed8a2796c537d32ce6a",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Beta Bionics Wins FDA Clearance for Next-Generation Insulin Algorithm",
-    "u": "https://finnhub.io/api/news?id=f32ec47c4026b2bad7c9baf6582bdaaed9369591e70bc252d340737f8e41ee1a",
+    "h": "5 Stocks Billionaires Are Dumping",
+    "u": "https://finnhub.io/api/news?id=3474b8bebf8f0a46de959df0eb9fe160cf295c0bd62820b6260c27db08650554",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "The Best 3 Healthcare Stocks to Buy for 2027",
-    "u": "https://finnhub.io/api/news?id=e98fe1ed56fd0bc0ff7fecb7ef2b9af109bd0be0005e3f896c789dadcbd4d913",
+    "h": "CareDx Stock Soars 341.8% YTD: What's Fueling the Massive Rally?",
+    "u": "https://finnhub.io/api/news?id=8222cc732c7d86fc01bd033e7b83cde478bbdb58b0e1b1bf0eb8e584608454b7",
     "s": "Yahoo",
-    "d": "Dec 6"
+    "d": "Dec 8"
    }
   ],
   "J": [
@@ -1751,82 +1743,82 @@
   ],
   "JPM": [
    {
-    "h": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
-    "u": "https://finnhub.io/api/news?id=4918b61dec1e8ccc1b0433c6ce7fc9efd0e105f23e3b17bb66b2031b7a49d963",
+    "h": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+    "u": "https://finnhub.io/api/news?id=cd4ccdcfa71a628fc31fc4c8e25dcc0bdaf1c89792d73130b848bbecea8fb0cf",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Why GE Vernova Stock Got Mashed on Monday",
-    "u": "https://finnhub.io/api/news?id=73e825ad6a61550b93239db17fe48c4cea896f8b56602cda96eb6c00df3c95ff",
+    "h": "JPMorganChase Declares Common Stock Dividend",
+    "u": "https://finnhub.io/api/news?id=b2bae838e205934cf78c29c5374eed3008169ad693c218b396508108e71930ca",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "JPMorgan Chase & Co. Elects Paul Ryan to its Board of Directors",
-    "u": "https://finnhub.io/api/news?id=56d2dcce4d0356dfce31913b20f3bc5caa864eade0bd7fc98f974fc80e63c989",
-    "s": "Fintel",
-    "d": "Dec 7"
+    "h": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
+    "u": "https://finnhub.io/api/news?id=bd740cc5b8d61b69fd3daf32d59b9837f3ef82052766767e253688f5cf293366",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "KKR": [
    {
-    "h": "Top Stock Reports for SpaceX, Salesforce & Eaton",
-    "u": "https://finnhub.io/api/news?id=0b46ed5cef45d972055d19c1b79764b0889c8f2852705bb803b646843a42c3b7",
+    "h": "Wall Street Just Got Its Wish: More Access to Alternative Assets for 401(k) Plans",
+    "u": "https://finnhub.io/api/news?id=b5d54be3ebead0b462087aa0ce9b8497d334ea42758b0811228bf563d0fe22f8",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Granite Point NYSE Delisting Adds to Mortgage REIT Strain",
-    "u": "https://finnhub.io/api/news?id=13189b21b93b4fb76c75d08dda28ba36923b129689b52c38e9f958424bce31fc",
+    "h": "FYihealth group Launches Broad-Based Ownership Program, Giving All Full-Time Employees a Stake in the Company's Future",
+    "u": "https://finnhub.io/api/news?id=bab4f36033029bd75d698dca15f72dcf9de9875cfbbd1fcaad902f095e3a8e0c",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "A Golden Buying Opportunity To Load Up On Panic Selling",
-    "u": "https://finnhub.io/api/news?id=2074438314614174ff7977d8814c8461c26bdb1f5b6a22becaec0d5cacd8a24a",
-    "s": "SeekingAlpha",
-    "d": "Dec 7"
+    "h": "Capital Group and KKR Expand Strategic Partnership with New Fund Offering Multiple Private Market Asset Classes in a Single Solution",
+    "u": "https://finnhub.io/api/news?id=0c7a02bdef711d06c82f41c5bcb500a41cb84ac893feb7f48e5ab5695dc5273e",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "KLAC": [
    {
-    "h": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-    "u": "https://finnhub.io/api/news?id=a4548936b0530707de8383a3bd102f2b64ff7056887e83517cef50d64c6cca67",
+    "h": "46% Upside for Applied Materials? New Street Thinks So, and Here\u2019s How",
+    "u": "https://finnhub.io/api/news?id=604956a1aed30779c782b86e49ce60a6f34fa6ea3e4c8fac4347cf99b8a4872f",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "The Chip Panic Is Overdone Heading Into 2027",
-    "u": "https://finnhub.io/api/news?id=c4dd1dc0f6fa7c029a8f931daa243784d49f5d30cfb5c4b2b14faac197a2d281",
-    "s": "SeekingAlpha",
-    "d": "Dec 7"
+    "h": "Can KLA Stock Hit $210?",
+    "u": "https://finnhub.io/api/news?id=e0caf1b13974d115c0861e5fe9c22439209e490604312589aa45dd1ca52073ea",
+    "s": "Yahoo",
+    "d": "Dec 8"
    },
    {
-    "h": "Wall Street Analysts Predict a 50.06% Upside in KLA (KLAC): Here's  What You Should Know",
-    "u": "https://finnhub.io/api/news?id=6b008953f5648e5fd6d68d6dfb73c7382f72978fe17d2b018d6a20825353298f",
+    "h": "Do Options Traders Know Something About KLA Stock We Don't?",
+    "u": "https://finnhub.io/api/news?id=1a9adb440e23591fbd95f000e4d4977a39ad8184be3ff49db9f32b16517cbea9",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "KO": [
    {
-    "h": "In 1919 a Banker in a Florida Tobacco Town Urged Farmers and Widows to Put Their Money in Coca-Cola at $40 a Share. The Families Wrote It Into Their Wills, and ",
-    "u": "https://finnhub.io/api/news?id=cd6f06bb11077c98d430bdaf0470c43f03a3daace4c9a92a7c95b25189efb21f",
+    "h": "Monthly, Quarterly or Twice a Year: How to Line Up Dividend Payers So a $600,000 Portfolio Pays Something Every Month",
+    "u": "https://finnhub.io/api/news?id=502929b26daf70e2deb77a98c7a945fdd39fa282dd5ce1d560cd5a511ba0c30d",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "The Best Stock to Invest $1,000 in Right Now",
-    "u": "https://finnhub.io/api/news?id=7be551ad5849f979ec648dd2cb4c61bcf1f382f42705b335e29aebf54661227d",
+    "h": "Coca Cola (KO) Stock Looks Fully Priced On Future Cash Flow",
+    "u": "https://finnhub.io/api/news?id=9b04c4cab3dcd003bc13456ac6c5490761d16b54599847765191bcffe7795ba4",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "PepsiCo (PEP) Stock May Look Reasonable On Its Lost Cinema Deal",
-    "u": "https://finnhub.io/api/news?id=ac5c353efd473078ddee1f4d4097dfa7e211b506fad61e6fa0004d512d436ec8",
+    "h": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold\u2014Here\u2019s What $10,000 Invested Over 25 Years Ago Is Worth Today",
+    "u": "https://finnhub.io/api/news?id=c073035639e9fea0904b84e0a142478cab72d8df50ca8d83fa4a719adb91af8e",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "KR": [
@@ -1871,122 +1863,122 @@
   ],
   "LITE": [
    {
-    "h": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
-    "u": "https://finnhub.io/api/news?id=dcf73a08112eb38860eca2f2bdc2893811e8d2ea8a96d0fc42227f07b48a4bcf",
+    "h": "Coherent Targets 45%+ Gross Margin: Can AI Demand Fuel Further Gains?",
+    "u": "https://finnhub.io/api/news?id=a8c69b323a07237f4c6eaaa700daf9a95db9e66dfe91fbe4bc928d8b814b298f",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Lumentum Holdings (LITE) Dropped, So What Is Driving Attention Now?",
-    "u": "https://finnhub.io/api/news?id=20e195048b86e28b15c13feb77177ba919c4b6cde1be261fc65f45f2b2064e42",
+    "h": "Lumentum Is Up 61% in a Year but Half Off Its High. Is It Worth Buying Marvell to Own It?",
+    "u": "https://finnhub.io/api/news?id=b455b4013ed30b9777c38c554c605587871d62b1b863420e76e1a41f5b048eba",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook",
-    "u": "https://finnhub.io/api/news?id=90302bcb9560124f21cef516c337796ad36793b2d2e23eb35845451942536cba",
+    "h": "Coherent Just Gained 24% in a Month: Take Profits, or Buy More?",
+    "u": "https://finnhub.io/api/news?id=4c504e06cd63d76f591dd571c52510625d5f78b6872ba7bfd700f3a6684692c2",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "LLY": [
    {
-    "h": "Mounjaro tops India drug sales as market grows 10.5%",
-    "u": "https://finnhub.io/api/news?id=d81411a9a6d2cbbaa61a2c45919e2407d5bee9ab653446bce3b324c1de4061cb",
+    "h": "Eli Lilly's 77-pound breakthrough raises big question",
+    "u": "https://finnhub.io/api/news?id=2af304afd0acf2beeeccb7a6dec7e21789180808ae6618b6ec3c8be10de1fd51",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Eli Lilly\u2019s CEO says it can roll out a new obesity drug every year for 4-5 years \u2014 and an experimental one beat Zepbound",
-    "u": "https://finnhub.io/api/news?id=f404a1e36c52714bcdea3409bd0ac9ff5150e7bbb18936d32622306d004e4073",
+    "h": "Sector Update: Healthcare Stocks Lower Late Afternoon",
+    "u": "https://finnhub.io/api/news?id=7d78662861c3973a7041738ed1cd9e1da5a91c14e3fc6da119c9403d00297249",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Eli Lilly Unveils $30 Billion Buyback as New Obesity Drug Outshines Tirzepatide",
-    "u": "https://finnhub.io/api/news?id=f74061dae956276724341793ac1d56424c17729f88a7b39cdaa4f570ea9163d3",
+    "h": "5 Best Stocks to Buy and Hold For 2027",
+    "u": "https://finnhub.io/api/news?id=38f9ad18711ebde84bf8401b9e6c3c7524c35ca4625246f2cf477ab393ba893e",
     "s": "Yahoo",
     "d": "Dec 8"
    }
   ],
   "LOW": [
    {
-    "h": "Lowe's Companies, Inc. Approves Performance Stock Option Award for President and CEO Marvin R. Ellison",
-    "u": "https://finnhub.io/api/news?id=a3e669509ea7c34ae7953c35cc8962a866b7d6fd00141cccef58b37c480935b4",
-    "s": "Fintel",
+    "h": "Lowe\u2019s Stock Has to Rise 39% for CEO Marvin Ellison\u2019s $40 Million Option to Fully Vest",
+    "u": "https://finnhub.io/api/news?id=c3a2b4cb8d6b76068a4da414f319b37eb07f5a35ed0256a48746dabd351fcd23",
+    "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "What Does A Fuel Squeeze Actually Cost Lowe's Stock?",
-    "u": "https://finnhub.io/api/news?id=2dba42e11d7f9b95f47d501e6e4469cf62b95dbe1553c3542b127b5a32339138",
-    "s": "Yahoo",
-    "d": "Dec 7"
+    "h": "SiteOne Landscape Supply: Up 35%, But The Easy Money May Have Been Made (Rating Downgrade)",
+    "u": "https://finnhub.io/api/news?id=2ac7f60ddce2d58ff487c91451e7461c1479ccb170c6e2579548f7413869f9e4",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
    },
    {
-    "h": "Trump Says the Housing Market Is \u201cDead\u201d Because of the Fed. That\u2019s a Big Problem for Home Depot",
-    "u": "https://finnhub.io/api/news?id=0b181dc782f26da47b25786d831f95e2c0ba592482365792f29d084ff63527f0",
+    "h": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?",
+    "u": "https://finnhub.io/api/news?id=25e292b0073b1474371e020521ea15444b33cac1644ac611100e581d39f9a8fa",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "LRCX": [
    {
-    "h": "Memory Prices Could Fall in 2028, but These Two Chip Equipment Stocks Could Keep Growing",
-    "u": "https://finnhub.io/api/news?id=9b1795fd98d66378bf8f359dcb17d3549f227b9d8aee5350709de0a2ff3d2d31",
+    "h": "46% Upside for Applied Materials? New Street Thinks So, and Here\u2019s How",
+    "u": "https://finnhub.io/api/news?id=604956a1aed30779c782b86e49ce60a6f34fa6ea3e4c8fac4347cf99b8a4872f",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Bernstein Says Micron\u2019s DRAM Is Trending Less Favorably. Lam Research Got 16% of Its Fiscal 2026 Revenue From Micron",
-    "u": "https://finnhub.io/api/news?id=711c5c3fd6e46cb1399a7b38129658e1723cd730dda26ceddf8e36800e2d3581",
+    "h": "How Jim Cramer\u2019s Lam Research Buy Plan Fared as Demand Grew",
+    "u": "https://finnhub.io/api/news?id=6c6220d5207a1596bf0d249f409e9bee84cb2dc35cd0f2cb74e55e44a82e41b3",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "5 Most Popular Undervalued Stocks Among Hedge Funds",
-    "u": "https://finnhub.io/api/news?id=6e160f808790f97e88adba30f04ee10c78f5f46e89ca0c26905698a1cc30c4eb",
+    "h": "Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales",
+    "u": "https://finnhub.io/api/news?id=9b8c9a1e1d0da1f2079e19594934f08d985d7ae7e2d5e81cd5f7c7e60f321738",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "LYB": [
+   {
+    "h": "Moat Stocks Climb As Tech Sell-Off Deepens",
+    "u": "https://finnhub.io/api/news?id=49148ba225ec8a2779d9f9a07931317aea0acba3b8edf8dc06dfa4b6f8574a0d",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
+   {
+    "h": "LyondellBasell: 3 Key Takeaways for Long-Term Investors",
+    "u": "https://finnhub.io/api/news?id=f1c2c5e6a4399875a14dd7057670b6a1c2fa2c8a072c5a2455ccd9c51094e784",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
    {
     "h": "LyondellBasell Industries N.V. (LYB) Presents at Goldman Sachs Industrials and Materials Conference 2026 - Slideshow",
     "u": "https://finnhub.io/api/news?id=81b016dd5c1d00ea7edf7e7839bd0c543eeb132dc0ba40121a6ec6db47a7f2f8",
     "s": "SeekingAlpha",
     "d": "Dec 7"
-   },
-   {
-    "h": "Clean Harbors Appoints Michael McMurray to Its Board of Directors",
-    "u": "https://finnhub.io/api/news?id=a9050d085c5e821db3c853b3f2dcc5132507bfeae7a19825e235500d6b0ed2e2",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "LyondellBasell Wraps Up Houston Refinery Sale for $320.5 Million",
-    "u": "https://finnhub.io/api/news?id=e85f3bccb4db255e09f7dd4035e8ebea951efbb61ecdb36bb1cb7c101a198012",
-    "s": "Yahoo",
-    "d": "Dec 7"
    }
   ],
   "MA": [
    {
-    "h": "Mastercard clutches Cap One cards",
-    "u": "https://finnhub.io/api/news?id=af27f47890ba555bd750ad4cc572621bf97be9905997e276e6f877ec5b3267fb",
+    "h": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+    "u": "https://finnhub.io/api/news?id=686ab9595034524918513fa30075c85bbbc38f5d702e446a3e2d6b33e3577350",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "TD Cowen Maintains Buy on Mastercard, Raises Price Target to $781",
-    "u": "https://finnhub.io/api/news?id=462dd1808a7bb461226c4360f222be1e94fb74442256c90e470b23531c0c32ca",
-    "s": "Benzinga",
-    "d": "Dec 7"
+    "h": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
+    "u": "https://finnhub.io/api/news?id=813f5855bfb17433d4e22e73fbc6131a7398f5b561f578c81e9efac1a03656ac",
+    "s": "Yahoo",
+    "d": "Dec 8"
    },
    {
-    "h": "Is Your Debit Card Safe From Fraud? Thieves Charged $30K to Dave Ramsey's Wife's Card. He Lost $0",
-    "u": "https://finnhub.io/api/news?id=5c880691485a8cade8b0f2e079e499d7778a892519556c0306a7c0d314ae7cb1",
+    "h": "TD Cowen names its best financial services idea for 2027",
+    "u": "https://finnhub.io/api/news?id=b8b1a86e6613b42c6c0aa6963aee3a6d3fb7c6c1a3963c892acb230521e2f802",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "MBGL": [
@@ -1999,22 +1991,22 @@
   ],
   "MCD": [
    {
-    "h": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who\u2019s Right?",
-    "u": "https://finnhub.io/api/news?id=5e51a9ae374ab1b0a418fd011eaa8dce09534ea8654bdecc2fd2ece1287726b7",
+    "h": "Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin",
+    "u": "https://finnhub.io/api/news?id=332ed251b689d30f78779fb63508fedd0d26b67d2be233a7a8e4409c5595fd0e",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
-    "u": "https://finnhub.io/api/news?id=f3d6676498bc3a70c55507037c1a481a57825159e9e5257226015e932b5eab5d",
+    "h": "Can Wendy's Breakfast Reset Unlock $200M in Restaurant EBITDA?",
+    "u": "https://finnhub.io/api/news?id=1c8dc36f284c7438d0ad0acfdc2064d79270c00b3a42efcbb131d7329ed26ace",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
-    "u": "https://finnhub.io/api/news?id=125f8f7fb3965fc689757622e38476ba2a59ec65340575e81d3dc28763a94a7c",
-    "s": "Yahoo",
-    "d": "Dec 7"
+    "h": "McDonald's: U.S. Value Problems Don't Set A Strong Foundation (Downgrade)",
+    "u": "https://finnhub.io/api/news?id=d6129461d2e4b7bf3720701a1918f810b70f5bd12260bb12ea6277974fdf8600",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
    }
   ],
   "MCK": [
@@ -2039,285 +2031,331 @@
   ],
   "MCO": [
    {
-    "h": "Moody\u2019s downgrades Flutter Entertainment to Ba2 on weaker 2026 earnings outlook",
-    "u": "https://finnhub.io/api/news?id=1b03fe8584f8e50a52e97ee6997f2ba5336bd967f3f9004eed43809a05329538",
+    "h": "Why an 8.40% Junk Bond Yield Doesn\u2019t Automatically Beat a 2% Dividend Yield",
+    "u": "https://finnhub.io/api/news?id=3559298bf7da78c8f52880f4ac68985778e86e16aaf32742a7ee51e69c929f32",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Yum! Brands Has Raised Its Dividend 150% Since 2017. These 3 Restaurant Stocks Keep Paying More",
-    "u": "https://finnhub.io/api/news?id=36276739b4041dd8024683025db148311967409314d70a09c82c259fff36490b",
+    "h": "Are You Overpaying For FICO Versus Its Rivals?",
+    "u": "https://finnhub.io/api/news?id=215d4da706e5ea8b86c793f2fbc672162c2a7b924b0e147f4afd7530365c3837",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Moody\u2019s to Acquire Minority Stake in Tassnief, Saudi Arabia\u2019s First Licensed Domestic Credit Rating Agency",
-    "u": "https://finnhub.io/api/news?id=04e5d35328042f2eba7453203ceb4693ef0bf5b180e05e5d667fff98448c23e0",
+    "h": "Can Tassnief Deal Drive Growth in Moody's Ratings Business?",
+    "u": "https://finnhub.io/api/news?id=3b11cae5f62bbc555f822146109af100849b882daa88089c0cb090a58a3a164e",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "MDLZ": [
+   {
+    "h": "Mondel\u0113z International Deepens Partnership with Circulate Capital Through Third Sustainable Futures Investment, Advancing Circular Packaging Ambitions",
+    "u": "https://finnhub.io/api/news?id=54f0c27674a451fd3dc3166cdd73a47d6b443822662b9c777c5b29b61d7db48c",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Celsius taps former Mondel\u0113z exec to oversee Alani Nu",
+    "u": "https://finnhub.io/api/news?id=d0c9bd67f78894efb984cf1401f11cec478b940ac3ed8d6e8cf4b820fab7d1da",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
    {
     "h": "These 3 Consumer Staples Stocks Keep Raising Their Dividends, and 2 Have Paid for Over a Century",
     "u": "https://finnhub.io/api/news?id=4a3d78b57a3de0a3b672c04b8002bfaec3e1ca2e3d969812f7ddc1ebf35bcbd8",
     "s": "Yahoo",
     "d": "Dec 6"
-   },
-   {
-    "h": "Michael Burry Shorted Coca-Cola. PepsiCo\u2019s Dividend Yields Nearly 2x as Much, and Mondelez Pays More Too",
-    "u": "https://finnhub.io/api/news?id=c6cf9fdfd07a4cf7a23a594c59685822bd0677965a0d349021de14cad15cdcd5",
-    "s": "Yahoo",
-    "d": "Dec 4"
-   },
-   {
-    "h": "Extruded Products Market Forecast to Grow from $76.2 Billion (2026) to $113.2 Billion by 2033, Profiling PepsiCo, Nestl\u00e9, General Mills, Mondelez & Other Key Pl",
-    "u": "https://finnhub.io/api/news?id=a994d2276408db979f239b489726962f414df8785be838784535604a823064ca",
-    "s": "Yahoo",
-    "d": "Dec 4"
    }
   ],
   "MDT": [
    {
-    "h": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
-    "u": "https://finnhub.io/api/news?id=822b6283b91bb3543c6ad54a6bc325bccba2275a0e653544bcba6d4695c32771",
+    "h": "3 Dividend Stocks Turning Syringes, Heart Devices and Diagnostic Tests Into Retirement Income",
+    "u": "https://finnhub.io/api/news?id=f7a537bee1675799b0024ab4b5b5235a11ec596f78176dae0d325c7a5e7164d8",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Medtronic Likely to Set Long-Term Financial Targets in Line With or Slightly Above 2020 Levels, Needham Says",
-    "u": "https://finnhub.io/api/news?id=7c7eca0d52bf5a29869fce571feff39bcf12b467525d4a8ef6b7caf758735367",
+    "h": "Your Medtronic Thesis Has One Loose End",
+    "u": "https://finnhub.io/api/news?id=a6fc75b3b31ea435891456c7cef64cec2115fd643cdbf073c21c220f77c53e70",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "4 Healthcare Dividend Stocks for the Week Ahead",
-    "u": "https://finnhub.io/api/news?id=c7a8ff477459839b11b80eccd470ddd911c849f33f0b7dd573e8a4bd3acbe70e",
+    "h": "Laparoscopic Instruments Market Forecast to Grow from $10.74 Billion (2026) to $15.86 Billion by 2031, Profiling Olympus, Karl Storz, Johnson & Johnson, Medtron",
+    "u": "https://finnhub.io/api/news?id=6e23f7463c02cec73af9a19915b944442af4014e6703fb9a3366a5206b3f7255",
     "s": "Yahoo",
-    "d": "Dec 6"
+    "d": "Dec 8"
    }
   ],
   "MRK": [
    {
-    "h": "Veterinary Implant Devices Market Forecast to Grow from $0.74 Billion (2026) to $0.98 Billion by 2031, Profiling Merck, Elanco, Zoetis, DePuy Synthes & Other Ke",
-    "u": "https://finnhub.io/api/news?id=99f4d24482d6a633e855c8dd88fed3f5e72c87ebd43b0fde5e4bbfb812cfd039",
+    "h": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+    "u": "https://finnhub.io/api/news?id=bea4d73494826002e718146b02c66a877b471386b75ebcee4f59f16b055478df",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Inside J&J\u2019s Investor Day: Growing Pains, Robots, and a $100 Billion Pharma Business",
+    "u": "https://finnhub.io/api/news?id=d325e0a8a09c9715847c930216af51796304b9b276cbbed8a2796c537d32ce6a",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Transformed J&J Outlines an Ambitious Next Chapter. It Now Needs a Skeptical Wall Street on Board.",
+    "u": "https://finnhub.io/api/news?id=3c7492cbc2783d83e271abee6f77cd44d1005f07bcb23c0503bfab90507497a8",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   }
+  ],
+  "MRSH": [
+   {
+    "h": "AON Trims 2026 Margin Outlook After USI Deal: What's Ahead?",
+    "u": "https://finnhub.io/api/news?id=1f18a3573ff400fdfe53844e09904bdf927e7033f14a6ab307724fd6f0158269",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Bruce Broussard to Succeed H. Edward Hanway as Independent Chair of the Marsh Board of Directors",
+    "u": "https://finnhub.io/api/news?id=b0ca32cf9adb6acc81a7cf846b6d27faeeaa6b48f2c7e7b0aec387e14f8fffdd",
     "s": "Yahoo",
     "d": "Dec 7"
    },
    {
-    "h": "4 Healthcare Dividend Stocks for the Week Ahead",
-    "u": "https://finnhub.io/api/news?id=c7a8ff477459839b11b80eccd470ddd911c849f33f0b7dd573e8a4bd3acbe70e",
-    "s": "Yahoo",
-    "d": "Dec 6"
-   },
-   {
-    "h": "Warning for Moderna: Trump\u2019s FDA Launches a Review of mRNA Standards as It Prepares a Melanoma Vaccine Filing",
-    "u": "https://finnhub.io/api/news?id=553fb735ab1e70f04cd85cce0c98b02aa675b140bdffff2ce40a9d98bbc22290",
-    "s": "Yahoo",
-    "d": "Dec 6"
+    "h": "Marsh Names Bruce Broussard To Succeed Ed Hanway As Independent Board Chair",
+    "u": "https://finnhub.io/api/news?id=8d24f7d448559f9661b48698804b45b7e74a2b2ccdf14a1c48ad49b180eb7770",
+    "s": "Benzinga",
+    "d": "Dec 7"
    }
   ],
   "MRVL": [
    {
-    "h": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
-    "u": "https://finnhub.io/api/news?id=b05d66ee250600ceb9b8e9f4c8b6defb020591c5cc6cee5df8b410da3f92ca5e",
+    "h": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
+    "u": "https://finnhub.io/api/news?id=9e014514b7afe2f229d3c47844d41547d998359f70907d449845ac2aeb1f9b5a",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
-    "u": "https://finnhub.io/api/news?id=dcf73a08112eb38860eca2f2bdc2893811e8d2ea8a96d0fc42227f07b48a4bcf",
+    "h": "Marvell Takes Aim at Credo's Cable Business",
+    "u": "https://finnhub.io/api/news?id=37d7d09d0142e7d7d423c5670f3f1fa914719d88021f75e03fc3d500ebde5a89",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Can Marvell (MRVL) Turn Custom AI Demand Into Sustained Growth?",
-    "u": "https://finnhub.io/api/news?id=023f36afd59977054cbd5b56dfb161591e6f622bb04a692cca0679f1c0b78ad3",
+    "h": "Marvell (MRVL) Stock Looks Pricey Following Its Ethernet AI Network Pivot",
+    "u": "https://finnhub.io/api/news?id=b56c2fe185db0afee9fd5cd9b97ac387a168b5ca976804fb8f8b1c370fc43544",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "MSFT": [
    {
-    "h": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
-    "u": "https://finnhub.io/api/news?id=bcf3f3798439a12affbd1cdd1d218bda050ab9c4694946dc33605e96fcadb07f",
+    "h": "How major US stock indexes fared Tuesday 12/8/2026",
+    "u": "https://finnhub.io/api/news?id=f51d9671613f4c14db151f469060e1aa8df7ffc660f878afccbe4d7e0400a604",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
-    "u": "https://finnhub.io/api/news?id=9cb7233fa143ed34432cbbe60d8e6d90678aed288042d9d264fcf80ba982fa0a",
+    "h": "Chance of an AI accident 'is growing,' Microsoft president explains",
+    "u": "https://finnhub.io/api/news?id=cc2dd5bf44500b3c5aac67900af003e5404f8ad3cc6d2a2ea19f665a11e5c46a",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-    "u": "https://finnhub.io/api/news?id=2780fa41f0e18d708247ee29a6a735d5cb3697f1d2eaf702652bc93e144838a5",
+    "h": "Anthropic blocks Claude from helping break encryption",
+    "u": "https://finnhub.io/api/news?id=e18987eb3c4bab950a19a7e7f156bff20bb305fc1863faedfe474d4798cfc781",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
+   }
+  ],
+  "MU": [
+   {
+    "h": "Billionaires Are Quietly Buying These 5 AI Stocks With a Little-Known Options Trick",
+    "u": "https://finnhub.io/api/news?id=25e31ab4f1cd56c28863e17b754c84628b87c72365db0d089ba4a8602c243134",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "The next big trade may have nothing to do with AI",
+    "u": "https://finnhub.io/api/news?id=8617f9da9229365cd3499ba1fbbdda888e02a51e143f72578114f4d7060960b5",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "The Pullback Jim Cramer Wanted Before Micron Stock More Than Doubled",
+    "u": "https://finnhub.io/api/news?id=7baa430a8f806068f614472d05b04f8f61a2130c60e661da2e0d11d623a81644",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "NOC": [
    {
-    "h": "Northrop Grumman Raised Its Quarterly Dividend Nearly 7%. Here\u2019s How Much You Need to Generate $15,000 a Year With L3Harris",
-    "u": "https://finnhub.io/api/news?id=7b27d42ab34eb2a726d276eb8c5944939ce088e9728c8459612a98805ed87b4b",
+    "h": "Rocket Lab Will Use \u201c50% of Neutron\u2019s Capacity\u201d for Its Own Satellites: Straight Out of the SpaceX Playbook",
+    "u": "https://finnhub.io/api/news?id=d5b6a76d0d4ebdab732d13f79c28c60dfbcce38407d83eb311ce1eebedf05de3",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "'U.S. moves to cut rocket launch regs; The U.S. government plans to further ease regulations as it aims for 10,000 federally licensed rocket launches annually b",
-    "u": "https://finnhub.io/api/news?id=3793f7b1ca2a045a637f359d626abd082cf40fa4e4c18ffce2b66dc13b3ea2aa",
+    "h": "Can Space Technology Contracts Support AeroVironment's Growth?",
+    "u": "https://finnhub.io/api/news?id=8f29201ad7bcc8cd42cb2f7150086fda88f03dcf7e074694d55cf2562480b3a0",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "'SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel' - Bloomberg Exclusive",
+    "u": "https://finnhub.io/api/news?id=2db144ace09a34a5949b9975c8570c81da91a0ed2af3644401eda314d5d291f1",
     "s": "Benzinga",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Northrop Grumman expands Apopka site with $70 million microchip investment",
-    "u": "https://finnhub.io/api/news?id=89f722d3ea1dcf082b70eff8dbaf9875dd87faa92d4833d86d502df9d2fd5dd9",
-    "s": "Yahoo",
-    "d": "Dec 6"
+    "d": "Dec 8"
    }
   ],
   "NOW": [
    {
-    "h": "ServiceNow (NOW) Stock Sees Modest Fair Value Cut After Mixed Analyst Revisions",
-    "u": "https://finnhub.io/api/news?id=f309acf78942b73b1fd0c1617a3cd2cdc32c371a74ac9797805d5e3d9409f7e7",
+    "h": "Cryptographic resilience becomes a governed enterprise workflow with the ServiceNow Super Intelligence Control Tower",
+    "u": "https://finnhub.io/api/news?id=8a0b786e1ba8f14eee174526806601fa82364937a18bd198856db3b36cc138db",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later",
-    "u": "https://finnhub.io/api/news?id=0c5e7e57296bcd2e306cfd1f486b9564e901dac2f313e121b5c05b14434a2ca6",
+    "h": "RapDev Named to Inc.'s 2026 Best in Business List for Best Growth Strategy",
+    "u": "https://finnhub.io/api/news?id=fa5fc526e01ae25161dc2faa4758f3ed1748d2a83c07e42f557bc66fd814d946",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
-    "u": "https://finnhub.io/api/news?id=5814f73965a08fd371d7d77ef18a78606c59957bec9f0848818b8b3ec1a0caa9",
+    "h": "5 Stocks Jim Cramer Couldn\u2019t Stop Talking About This Year",
+    "u": "https://finnhub.io/api/news?id=274f7537a50cdeffbfc9e264c9c6d5fb6304294c9b3f1c6a3ba29d5aa2d077e6",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "NVDA": [
    {
-    "h": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
-    "u": "https://finnhub.io/api/news?id=fe06fb7e33eaaa6e3989629296963f3e94533c39a5ff5771a56c104cd50b6a7a",
+    "h": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+    "u": "https://finnhub.io/api/news?id=3971b1bd2642c992c71974839d830a15655d41f97ab687b21cff71bd8e64f35a",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst",
-    "u": "https://finnhub.io/api/news?id=7dcfdf690bcc5d3d01c944c1685083a6cb101252c096101ee9b7a0c13ab3cfe7",
+    "h": "Antalpha Platform Holding Company Q3 2026 Earnings Call Summary",
+    "u": "https://finnhub.io/api/news?id=8b1cb7d16b599a459cbdd3763e6bf1abeb601b7420f90c561b663f03f37e14b6",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March",
-    "u": "https://finnhub.io/api/news?id=42516dd6b2d112364c147b6b95d593676195b4710e54d5cb6f929859d32596ba",
+    "h": "AutoZone, Inc. Q1 2027 Earnings Call Summary",
+    "u": "https://finnhub.io/api/news?id=35bfcdba2a06536aa0a7b24a0ff1b950a8687d2b6c9c36a762507798de00e1e1",
     "s": "Yahoo",
     "d": "Dec 8"
    }
   ],
   "PANW": [
    {
-    "h": "CrowdStrike Stock (CRWD) Looks Too Expensive After Climbing More Than 500%",
-    "u": "https://finnhub.io/api/news?id=5b12068ffcd165f529b7b4a0087a56221e258009868b7d7366397ff859b8d15d",
+    "h": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+    "u": "https://finnhub.io/api/news?id=cd4ccdcfa71a628fc31fc4c8e25dcc0bdaf1c89792d73130b848bbecea8fb0cf",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Cybersecurity vs quantum computing: which sector offers better value",
-    "u": "https://finnhub.io/api/news?id=f9429991a8df8cae23e00046162ad4f16c46700d8c940139340ab2b0e2821fd5",
+    "h": "Zscaler Is Up 75% in 3 Months. Mizuho Sees More Upside",
+    "u": "https://finnhub.io/api/news?id=c1e7b30f7bd2f3932ae146e49168861745bc69fa6ed6897ecf35bd77de572b0e",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Google Sets Crucial March Deadline After NSA Warning",
-    "u": "https://finnhub.io/api/news?id=392d70b714777d807dde1789698aaa68618be76193695f1e010cb9443b37c594",
+    "h": "Why Palo Alto Networks Stock (PANW) Is Still Worth Buying at Record Highs",
+    "u": "https://finnhub.io/api/news?id=879d05bde6229f5f4b5c0e0f29aa2e12304dfbf599fea1fd7fc85607e5133169",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "PEP": [
    {
-    "h": "PepsiCo (PEP) Stock May Look Reasonable On Its Lost Cinema Deal",
-    "u": "https://finnhub.io/api/news?id=ac5c353efd473078ddee1f4d4097dfa7e211b506fad61e6fa0004d512d436ec8",
-    "s": "Yahoo",
-    "d": "Dec 7"
+    "h": "My Top 10 High-Yield Picks For December 2026: One Yields 9%+",
+    "u": "https://finnhub.io/api/news?id=2ed0a26b0089d7538a201b1ef862e2d28da0aabdb2b089b0c770b4e9f156579c",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
    },
    {
-    "h": "$800,000 in Dividend Stocks, REITs or Bond Funds Can Pay the Same Each Month. After Taxes, the Paychecks Look Very Different",
-    "u": "https://finnhub.io/api/news?id=706a9ff3dbd20e30c625c39d6012cbf9c6f2ecaae64f9c98d32ebd56c0e81397",
+    "h": "PepsiCo Is Down 30% From Its High, but It Has Raised Its Dividend for 54 Straight Years. Here's Why I'd Buy in December.",
+    "u": "https://finnhub.io/api/news?id=94f79d79efa029ecb64e43431e867fc570c0adbbea7c3bae790d800c9ab14fe5",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "4 Consumer Staples Dividend Stocks That Belong in a Retirement Portfolio",
-    "u": "https://finnhub.io/api/news?id=6fa8771b04d947371eb17968edb5fc11c5bde8b8956049fe28f586d9ed092d39",
+    "h": "Pepsi-Cola Went Bankrupt in 1923 and Again in 1931. Its New Owner Offered the Company to Coca-Cola, Which Passed. Today PepsiCo Is Worth About $190 Billion, Has",
+    "u": "https://finnhub.io/api/news?id=cfaf208233b5dbaf2ec60e9f5e1ecb0cde0d644a419c9c2ec4f63abd76238c8c",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "PG": [
    {
-    "h": "The 2 Best Dividend Stocks to Buy Now and Hold Forever",
-    "u": "https://finnhub.io/api/news?id=2040762b757c85c6560d39e36c8539ec995290231b80feb76ff452dfc21a5058",
+    "h": "3 Elite Dividend Stocks That Kept Paying You Through the Worst Market Crash in Decades",
+    "u": "https://finnhub.io/api/news?id=b1df5739f3df5e0fa84ed61b5c7bd34e6542ba730f144abec48f818ef508664f",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Coca-Cola, Procter & Gamble, and Colgate-Palmolive All Hit 52-Week Highs in November. Here's the Price I'd Pay for Each Right Now.",
-    "u": "https://finnhub.io/api/news?id=1120956e2c74f502e018ed64c22203c19928a6e6d67746b61d3ad39c5bc62f77",
+    "h": "Monthly, Quarterly or Twice a Year: How to Line Up Dividend Payers So a $600,000 Portfolio Pays Something Every Month",
+    "u": "https://finnhub.io/api/news?id=502929b26daf70e2deb77a98c7a945fdd39fa282dd5ce1d560cd5a511ba0c30d",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "4 Consumer Staples Dividend Stocks That Belong in a Retirement Portfolio",
-    "u": "https://finnhub.io/api/news?id=6fa8771b04d947371eb17968edb5fc11c5bde8b8956049fe28f586d9ed092d39",
+    "h": "Can Innovation Help Procter & Gamble Navigate Slower Category Growth?",
+    "u": "https://finnhub.io/api/news?id=46c94b30c35042be3f2f30c31bedeac2adde2b68c282289176667a20d00fab20",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "PLD": [
    {
-    "h": "Warehouse Power Becomes a Class A Test for Industrial Owners",
-    "u": "https://finnhub.io/api/news?id=3a81d8d8733f103dd1d28f9d4cff5cf570713e78ac156a80920c1feb68bf202c",
+    "h": "Equus Sells 457,691 SF Houston Industrial Portfolio",
+    "u": "https://finnhub.io/api/news?id=9c243a3d5ca682facf9c1d8440fdd2c12894888b7e9a0842d8c4555a73b71fa6",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "These 3 Warehouse REITs Could Save Roth IRA Investors $6,590 a Year in Taxes",
-    "u": "https://finnhub.io/api/news?id=629013cb3103801e51487057efe5acdea2adf0f7124854cb7ed9ef0760d3564c",
+    "h": "Form 8.3",
+    "u": "https://finnhub.io/api/news?id=4f6c2622b38c649709aa002e35b033b18f50d07c8cb647a3c92a47617949629a",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
     "h": "Form 8.3 Prologis, Inc",
-    "u": "https://finnhub.io/api/news?id=bbab9f0f36cfc719c14fdbf5b536b0879395b0c77d0f290073cd1d0efa4d79d8",
+    "u": "https://finnhub.io/api/news?id=ec8a79da27cba5ba220a6450107071b4262aee38361417188c0f19c7e029250f",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "PNC": [
    {
-    "h": "3 US Bank Stocks That Could Benefit If Interest Rates Stay Higher Longer",
-    "u": "https://finnhub.io/api/news?id=387f3c969e14d4a7ee42c891fbba4d913374194ff12040f1294f75f7b566dfeb",
+    "h": "A $600,000 Portfolio in PNC, Iron Mountain and Kinder Morgan Pays $22,358 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+    "u": "https://finnhub.io/api/news?id=43608904806862220e6f58b2348e3433a1e4d05838c36cf21ffa95bae195912b",
     "s": "Yahoo",
-    "d": "Dec 6"
+    "d": "Dec 8"
    },
    {
-    "h": "United Fidelity Is the Biggest U.S. Bank Failure Since April 2024. JPMorgan, PNC and U.S. Bancorp Raised Dividends This Year",
-    "u": "https://finnhub.io/api/news?id=a5edd2963de7634eb51843b5de71e70281bc8b900ab261340a551507b4367585",
+    "h": "How Is PNC Financial\u2019s Stock Performance Compared to Other Bank Stocks?",
+    "u": "https://finnhub.io/api/news?id=2c62fdc9bcbafac2af9151e911ef1519137ab88c12289bdbb0289deb3b59bac3",
     "s": "Yahoo",
-    "d": "Dec 4"
+    "d": "Dec 8"
    },
    {
-    "h": "How Many Shares of Fifth Third Bancorp, PNC or Prosperity Bancshares Pay $1,000 a Month in Dividends?",
-    "u": "https://finnhub.io/api/news?id=f5688f44954468430032afcd7c2b2213db35a160085e6b2d3fae31fd1a742947",
+    "h": "5 Big Funds Bought PNC Financial Services Last Quarter, While 5 Sold. Who\u2019s Right?",
+    "u": "https://finnhub.io/api/news?id=57fb1d89f975fea74f33ff520353642427a953202e14cd328bcdaa6073f06489",
     "s": "Yahoo",
-    "d": "Dec 4"
+    "d": "Dec 8"
    }
   ],
   "PNFP": [
+   {
+    "h": "Pinnacle Financial Partners, Inc. (PNFP) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+    "u": "https://finnhub.io/api/news?id=d2e74589d2c4fafbe515a85f8c5aadc4f94a469832b0f1380bf3e536f7f89428",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
    {
     "h": "3 US Financial Stocks Retail Investors Are Watching for Higher Rates",
     "u": "https://finnhub.io/api/news?id=6d82ce7deb52de1cf3c8b21dcdfbd17a6bde1f5a576a0783244491ea942239a6",
@@ -2333,45 +2371,51 @@
   ],
   "PSX": [
    {
-    "h": "Is Phillips 66 Stock Outperforming the S&P 500?",
-    "u": "https://finnhub.io/api/news?id=db834ec89490db40cb41802630e9b15da5c56825c6ec597e7870194344ddbcdd",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "A $6.9 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-    "u": "https://finnhub.io/api/news?id=dd590ed9de73fe461b38204f535b7183f56cf32b4a57eb2550f66070e38d9369",
-    "s": "Yahoo",
-    "d": "Dec 6"
-   },
-   {
-    "h": "6 Big Funds Bought Valero Energy Last Quarter, While 10 Sold. Who\u2019s Right?",
-    "u": "https://finnhub.io/api/news?id=0647b5a77a2abadc29f46bf59547c4e69126c748a555b11bee52465b3b090bf9",
-    "s": "Yahoo",
-    "d": "Dec 6"
-   }
-  ],
-  "QCOM": [
-   {
-    "h": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
-    "u": "https://finnhub.io/api/news?id=c66589162c8e3bb625f6af4473c81962ad649d885a939122210625cef1ade46f",
+    "h": "3 Dividend Stocks For Reliable Passive Income In 2026",
+    "u": "https://finnhub.io/api/news?id=d669096f738176cd1e98663954e9745720c519cc682bd008078a87d08dca747e",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Qualcomm (QCOM) Faces Rising Pressure In Automotive Chips",
-    "u": "https://finnhub.io/api/news?id=f9b3c8dfd84b916e415eb62077f9122d24e90f978452543121bbe7c64cedcf19",
+    "h": "HF Sinclair Trades at Steep Discount: Is Now the Right Time to Buy?",
+    "u": "https://finnhub.io/api/news?id=f29696faf8a24170a40002badce7d835ab5c22a868a6ee72f8038f5c247b519d",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "SK Hynix Is Ending 24GB Phone Memory Chips in 2027 to Make More for AI",
-    "u": "https://finnhub.io/api/news?id=5a6b56cd5ae22531c1f9358f17711849104db7a8f0a4f48eafaafd7be805b6d4",
+    "h": "Phillips 66 Stock Surges 79% in a Year: Time to Take a Position?",
+    "u": "https://finnhub.io/api/news?id=be53531d62ad879debaab72c9983054d8533f0cf46ca053b2aeac8cc235c4ce9",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
+   }
+  ],
+  "QCOM": [
+   {
+    "h": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
+    "u": "https://finnhub.io/api/news?id=9e39d9acc4df89e655b9edcf9430e8709b50f2f47f2d0fdb6a781945b315bd44",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "5 Stocks Billionaires Are Dumping",
+    "u": "https://finnhub.io/api/news?id=3474b8bebf8f0a46de959df0eb9fe160cf295c0bd62820b6260c27db08650554",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Citi sees 77% upside in TSMC after Arizona milestone",
+    "u": "https://finnhub.io/api/news?id=955882ebe35be34fdffcefbd54143b684ea6bbcfe7cbbfeaf020ec5f636acada",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "ROK": [
+   {
+    "h": "Rockwell Automation (NYSE:ROK): A Quality Dividend Stock for Income Investors",
+    "u": "https://finnhub.io/api/news?id=e75c01cd6b4c180832e57e63d3191fca01216bbd667cdec4f522a94ae3e4c304",
+    "s": "ChartMill",
+    "d": "Dec 8"
+   },
    {
     "h": "3 Industrial Dividend Stocks Cashing In on Data Centers, Aerospace and Factory Automation",
     "u": "https://finnhub.io/api/news?id=909390896d2d5a306c962e99b8c84fe231a1f803c4d08e066e83079bec2e6ee1",
@@ -2381,32 +2425,6 @@
    {
     "h": "AI Processing Control Market Forecast to Grow from $4.04 Billion (2025) to $11.29 Billion by 2030, Profiling Siemens, ABB, Schneider Electric, Rockwell Automati",
     "u": "https://finnhub.io/api/news?id=3b3b0af90699527935b33b2c6b55efeb912dc5986e87f042c4a6dfd68b39bb43",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Rockwell Automation Advances Secure Agentic AI With NVIDIA",
-    "u": "https://finnhub.io/api/news?id=4cd7b6ee4f7682bf75605af103c714ed0a3ba5ce01a4c2e34f284f50ef690957",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   }
-  ],
-  "SHOP": [
-   {
-    "h": "Kochava\u2019s Grant Cohen: CTV Budgets Follow Results",
-    "u": "https://finnhub.io/api/news?id=5404efc93b591ddb5b7912dfc3c5c1d30a0585bc541211bd1c9d5621dd66ed38",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase",
-    "u": "https://finnhub.io/api/news?id=b926d722df5dd724883b7b94309849787b718959e9643ab96c098bcec8717b73",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout",
-    "u": "https://finnhub.io/api/news?id=f9d9d0438371ca2fc2be865d45c712f9b6fe699c7fc14e052fb1a71a6e9fd1c6",
     "s": "Yahoo",
     "d": "Dec 7"
    }
@@ -2431,23 +2449,43 @@
     "d": "Dec 3"
    }
   ],
+  "SPGI": [
+   {
+    "h": "S&P Global Energy's Clean Energy Top Trends for 2027: A New Security Premium Reshapes Clean Energy Investment",
+    "u": "https://finnhub.io/api/news?id=56e3158619a255e840cb6f2fde7b5486337bf8d533a3c1e83c926cce4d02cd97",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Why an 8.40% Junk Bond Yield Doesn\u2019t Automatically Beat a 2% Dividend Yield",
+    "u": "https://finnhub.io/api/news?id=3559298bf7da78c8f52880f4ac68985778e86e16aaf32742a7ee51e69c929f32",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "S&P Dow Jones Indices and Kalshi Launch First Indices Based on Kalshi Basketball Event Contracts, Powered by Databricks",
+    "u": "https://finnhub.io/api/news?id=f02911f1b03986543c2dd9df2c0953fa083cb59b7e3e08faf9cf5489be777c76",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   }
+  ],
   "SPYM": [
+   {
+    "h": "Should State Street SPDR Portfolio S&P 500 ETF - ETF Class Shares (SPYM) Be on Your Investing Radar?",
+    "u": "https://finnhub.io/api/news?id=67ea0e2db837eaa330bd03d62e0041c4113422033569c03d55d1d9a93651f8ec",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "ValuEngine Weekly Market Commentary",
+    "u": "https://finnhub.io/api/news?id=4d489763f201a50659afc04e9d2893cd07a3d678edf2ea3ef4ee9fe42653db00",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
    {
     "h": "How to Invest Like Warren Buffett: 5 Timeless Lessons",
     "u": "https://finnhub.io/api/news?id=4a6675fef27a6ef9a9196a85e43b04371425b3fbd95f801dda91ebfeb39969ed",
     "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Buffett's Final Score",
-    "u": "https://finnhub.io/api/news?id=bc5a8c0e2ab9fe1f2bd25b53691fba7c00617bb9ce69811229bbb6141a46dfdf",
-    "s": "SeekingAlpha",
-    "d": "Dec 7"
-   },
-   {
-    "h": "S&P 500's Huang Boomerang Rally Stalls Out As Troubled CEO Testifies Before Congress",
-    "u": "https://finnhub.io/api/news?id=a821690498280fc52348d146d4dbba5ec07ec391d847257dbb99580eb740cd58",
-    "s": "SeekingAlpha",
     "d": "Dec 7"
    }
   ],
@@ -2461,125 +2499,131 @@
   ],
   "STX": [
    {
-    "h": "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More?",
-    "u": "https://finnhub.io/api/news?id=8d7a630c5cd9019795ff8c57ee477926c09bcc7f81988b9653c5fa79a0e2ba06",
+    "h": "3 Dividend Stocks Behind the Drives, Storage Systems and Fiber Powering the AI Boom",
+    "u": "https://finnhub.io/api/news?id=8cb4fc4136752763568b54476724d88aaf448df0aa6dabc20692c0cd87b2ad7d",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "5 Most Popular Undervalued Stocks Among Hedge Funds",
-    "u": "https://finnhub.io/api/news?id=6e160f808790f97e88adba30f04ee10c78f5f46e89ca0c26905698a1cc30c4eb",
+    "h": "Veteran Analyst Drops Major Reality Check on AI Stocks",
+    "u": "https://finnhub.io/api/news?id=d71afd40c45e702f92986726ae5f05d456afe6e487fdd1acd96656e024c321e6",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
-    "u": "https://finnhub.io/api/news?id=b12773636dca0662a33e9a9cacc9202545ea67c2b354ae2dd4487c345dad0173",
-    "s": "ChartMill",
-    "d": "Dec 7"
+    "h": "A 65-Year-Old Who Bought 1,000 SanDisk Shares at $29 a Year Ago Watched a Two-Day Selloff Sink It 15%. Here\u2019s What\u2019s Left of His $74,000 Gain",
+    "u": "https://finnhub.io/api/news?id=74450d9f1d4f8bf037770ff95c6198948499a5e0b0f4050a2ef8a3689ba508d4",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "T": [
    {
-    "h": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
-    "u": "https://finnhub.io/api/news?id=2faa6cb61932d26dd706bf8bdaba709fc922447dbc2e269b42071ab9fc7f7793",
+    "h": "AST SpaceMobile vs. Firefly Aerospace: Which Space Infrastructure Stock Is a Better Buy for 2027?",
+    "u": "https://finnhub.io/api/news?id=4fe39842e535367f6256f16d2b8e7c28d7b749140302289725ee86ed6bea2956",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Verizon, T-Mobile, and AT&T: telecom stock picks amid SpaceX competition fears",
-    "u": "https://finnhub.io/api/news?id=014bd4f6460498ce9dd204c707ef380f744efcf10551a66d32ec7c49001b6b2c",
+    "h": "Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street",
+    "u": "https://finnhub.io/api/news?id=6abf02a9018f4d0acf65ce7e9c3c64f10e2b76d1ef16c56f064bba73ce88be96",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8",
-    "u": "https://finnhub.io/api/news?id=752d5aeb30b03dad139c1869165535b45565c90a25b2830933410617047c3902",
-    "s": "Yahoo",
-    "d": "Dec 7"
+    "h": "Most Active S&P 500 Stocks on Dec. 8: NVDA, T and SNDK Top Volume",
+    "u": "https://finnhub.io/api/news?id=df71a6bb4b6359e8f3b27af9990dde49f84fb53a5bed96fe26c9a59d25ee3b47",
+    "s": "ChartMill",
+    "d": "Dec 8"
    }
   ],
   "TDG": [
    {
-    "h": "3 Space Stocks To Watch In December 2026",
-    "u": "https://finnhub.io/api/news?id=bf5031328f4e2d5165b16b695a00866d32a8d6f5feab30ce059d8321a1b102c5",
+    "h": "TransDigm Group Incorporated (TDG) Among the Best Aerospace to Buy for 2027",
+    "u": "https://finnhub.io/api/news?id=f1ff07554834904a6f581ea2bee23c75a8255ba6618d801496eee5f7ced10120",
     "s": "Yahoo",
-    "d": "Dec 5"
+    "d": "Dec 8"
    },
    {
-    "h": "Here's How Much $100 Invested In TransDigm Group 5 Years Ago Would Be Worth Today",
-    "u": "https://finnhub.io/api/news?id=3345576f8bb4aa148992251d47af6b21d78589650fb500dc8bd344a361094a79",
-    "s": "Benzinga",
-    "d": "Dec 4"
+    "h": "TransDigm Group Incorporated Furnishes Investor Presentation Materials",
+    "u": "https://finnhub.io/api/news?id=211b6178280c36a099b6e9172aba93286ca35375e54306c21104d512ee8d2d8c",
+    "s": "Fintel",
+    "d": "Dec 8"
    },
    {
-    "h": "Is TransDigm Group Stock Underperforming the Nasdaq?",
-    "u": "https://finnhub.io/api/news?id=459f9773122f6213bee6df0ef5621afff188f00c21da986a6824b8362a9725dd",
+    "h": "Rocket Lab Declines 4.9% Over the Past Month: How to Play the Stock?",
+    "u": "https://finnhub.io/api/news?id=0970fd9bcff72f3a1e7735a8ca06a5401ce2c23beef23b7e63352fb98e11c131",
     "s": "Yahoo",
-    "d": "Dec 3"
+    "d": "Dec 8"
    }
   ],
   "TGT": [
    {
-    "h": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
-    "u": "https://finnhub.io/api/news?id=a3e62a14f1b0abdd70ae6174ec68dfe0214e6cbd88f57cac6adee97a8bff42ae",
+    "h": "Retail Stock Rally Could End as Shoppers Pull Back on Credit Cards Heading Into the Holidays",
+    "u": "https://finnhub.io/api/news?id=73d1475e884eac1b6800f2726a9b871bcd2f7edfe534f616ab402b5a979bbaa1",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Ulta Beauty strikes major partnership after Target breakup",
-    "u": "https://finnhub.io/api/news?id=d9d90d1e9e9f40a8e3a4c86655a1bb8ec471b8a6b0f666f66ee60722daedff0a",
+    "h": "Private markets are open to 401(k)s: What it means for your retirement savings",
+    "u": "https://finnhub.io/api/news?id=a646f6aed32927e401fdb132f2469d594f42e2180e1d18a9545af9203354d1cd",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Best Buy Online Sales Gain Momentum as Marketplace Reach Expands",
-    "u": "https://finnhub.io/api/news?id=6ec3ebb94cc68dd61c4f8ee41327f6c0274116c23dcb1f7263bbb5c3477d2a54",
+    "h": "Justin Bieber\u2019s $25 SKYLRK earbuds fuel chaos at Target",
+    "u": "https://finnhub.io/api/news?id=ac996ddf35ae57282712ec5559148d78545b32a01b9efbb1e30d50de50e29c47",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "TJX": [
    {
-    "h": "5 Big Funds Bought Ross Stores Last Quarter, While 5 Sold. Who\u2019s Right?",
-    "u": "https://finnhub.io/api/news?id=9283966ac65666abda7728cf4a67d4ba4bc44ff55c70d0df7009e972cc61bb99",
+    "h": "The TJX Companies, Inc. Announces Quarterly Common Stock Dividend",
+    "u": "https://finnhub.io/api/news?id=92e9ed161632fe46199eeb90f3090167749778414164b3d3e43c1bffa5cdc6cc",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Amazon stands out as the best all-weather consumer stock",
-    "u": "https://finnhub.io/api/news?id=2caef37b564d7246442a4f9e2e0f3fc67de62da2c4ccaf4c4460d073f166edd6",
+    "h": "TJX's HomeGoods Outperforms Marmaxx: What's Driving the Momentum?",
+    "u": "https://finnhub.io/api/news?id=8a8ddcf8703d5c9fac931df578701e362d6b39e4fb8e16871927ffa135aa2112",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
-    "u": "https://finnhub.io/api/news?id=d60a713ec0821c8e830a228c04dd6ffb978c35bf5a851bd0efc66aced1b147a5",
-    "s": "Yahoo",
-    "d": "Dec 6"
+    "h": "Wells Fargo Maintains Equal-Weight on TJX Companies, Lowers Price Target to $130",
+    "u": "https://finnhub.io/api/news?id=8bfe30a2bed282df49ea217bf660db7f7eafc86f2b2e61fe34280b16f1355c93",
+    "s": "Benzinga",
+    "d": "Dec 7"
    }
   ],
   "TMO": [
    {
-    "h": "Clinical Trials Support Services Market Forecast to Grow from USD 30.01 Billion (2026) to USD 41.98 Billion by 2031, Profiling IQVIA, Labcorp, Thermo Fisher (PP",
-    "u": "https://finnhub.io/api/news?id=7197a6c4957e75217a096afa2dba2b8f16ad594ce865bac91e8ac50fecea90c7",
+    "h": "Quantum BioPharma (QNTM) Takes Different Route Into Progressive MS, Targeting Pathway Involved in Myelin Damage",
+    "u": "https://finnhub.io/api/news?id=cdfd1d092712ab154650e31e2cf3229f36bbd03a092c3f7c58e23ea2f23c4a42",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Southern Company Expands Renewable Portfolio With Texas Solar Project",
-    "u": "https://finnhub.io/api/news?id=acd74ba711ba978075cdbc37d11cdb68630166d6b1d2504254c56b0a4b2567bf",
+    "h": "PFAS Testing Market Forecast to Grow from $0.50 Billion (2026) to $0.95 Billion by 2031, Profiling Thermo Fisher Scientific, Agilent, Waters, Shimadzu & Other K",
+    "u": "https://finnhub.io/api/news?id=9595c3f4ee33dfac3f0451cf9fd4bca86999a20420f56b72ebffd54c7b9a2916",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Gene Expression Analysis Market Forecast to Grow from $3.7 Billion (2025) to $6.3 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, QIAGEN, BGI & O",
-    "u": "https://finnhub.io/api/news?id=ec2539168be7d85e97956fffc83a7bb341680ffa2fc879515d89f71267313b5d",
+    "h": "Pharmaceutical Services Outsourcing Market Forecast to Grow from $95.47 Billion (2026) to $152.16 Billion by 2032, Profiling Charles River Laboratories, IQVIA, ",
+    "u": "https://finnhub.io/api/news?id=1cbe6e9aae3b6715a86c5f66765bc83f55ae03e12165b475c4488743bcf669f8",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    }
   ],
   "TOELF": [
+   {
+    "h": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+    "u": "https://finnhub.io/api/news?id=27627e554a36b93c20026ddc445b147f6f4e9015475f1e21f84ac6f068cfaf10",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
    {
     "h": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
     "u": "https://finnhub.io/api/news?id=a4548936b0530707de8383a3bd102f2b64ff7056887e83517cef50d64c6cca67",
@@ -2591,95 +2635,55 @@
     "u": "https://finnhub.io/api/news?id=dda594120af296d673786cabe64f692e8e2c92003cd0b53ac21d86a7585a2cb8",
     "s": "Yahoo",
     "d": "Dec 3"
-   },
-   {
-    "h": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-    "u": "https://finnhub.io/api/news?id=535223b16e929acddd7bc04e4d65265d2e23c7ba47a282b85c1005fab6708c38",
-    "s": "Yahoo",
-    "d": "Dec 3"
    }
   ],
   "TPR": [
    {
-    "h": "Top Stock Reports for SpaceX, Salesforce & Eaton",
-    "u": "https://finnhub.io/api/news?id=0b46ed5cef45d972055d19c1b79764b0889c8f2852705bb803b646843a42c3b7",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run?",
-    "u": "https://finnhub.io/api/news?id=64dfa4e4c899154da54ca935745ed3410c39e24a9f837a65aac70c32bd73ed2c",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test",
-    "u": "https://finnhub.io/api/news?id=40121ae96567e43d75deb2ef4b56dab099f8a2f3ebe6ede6f1a1e19a35a058e0",
-    "s": "Yahoo",
-    "d": "Dec 6"
-   }
-  ],
-  "TSLA": [
-   {
-    "h": "Musk Pitches Tesla Owners Renting Out Their Cars Like \u201cUber and Airbnb.\u201d Hertz Should Pay Attention",
-    "u": "https://finnhub.io/api/news?id=22ea5a77c6790a2951f5280b912c1af76c0a4aa7e7268f3f7de51a9938808e64",
+    "h": "COACH EXPANDS \"&COACH\" AS GEN Z CO-CREATORS TAKE A GREATER ROLE IN SHAPING ITS STORIES",
+    "u": "https://finnhub.io/api/news?id=7a15d355c06ee97012a2f155cfbee38e569d46a4062a306cf0982a211bf4af53",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-    "u": "https://finnhub.io/api/news?id=2a3e7b8020bf40f59b19793b5157e31fff56ebf48406f414873b0bc2788c41f1",
+    "h": "Buy 3 Apparel and Shoes Stocks to Tap Solid Short-Term Price Upside",
+    "u": "https://finnhub.io/api/news?id=6f4778e70fe8c99f7899930cb146e2ab8074b9941797988f81426ab9bcbacc52",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
-    "u": "https://finnhub.io/api/news?id=9cb7233fa143ed34432cbbe60d8e6d90678aed288042d9d264fcf80ba982fa0a",
-    "s": "Yahoo",
+    "h": "Holiday Preview 2026: A Look Into The Consumer",
+    "u": "https://finnhub.io/api/news?id=ab941226d30592a874e404da71383498c754f727a448dcfac6e1d86ab7b33020",
+    "s": "SeekingAlpha",
     "d": "Dec 8"
-   }
-  ],
-  "TSM": [
-   {
-    "h": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
-    "u": "https://finnhub.io/api/news?id=1bcd464b0bfebaa3ec6b5eda6fc96a06a962eeb6eef02647b43f58de98265f9a",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-    "u": "https://finnhub.io/api/news?id=ecd7c5fb8b4ae0218041cd0c0f64ccf6e9eed991df82f83cf1653d8fbd671fa8",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
-    "u": "https://finnhub.io/api/news?id=9442713b61c5181cf3f78f1d16d06d048f58bfa439df5bee476b92dcad4dfa06",
-    "s": "Yahoo",
-    "d": "Dec 7"
    }
   ],
   "UNH": [
    {
-    "h": "6 Big Funds Bought Cencora Last Quarter, While 5 Sold. Who\u2019s Right?",
-    "u": "https://finnhub.io/api/news?id=15498c5434eaad613d45d7a3f40cf9697dc8c0c785b9444575d5db2f150b4c71",
+    "h": "Mark Farrah Associates Assesses Enrollment Trends for the Employer-Group Medicare Advantage Market",
+    "u": "https://finnhub.io/api/news?id=e7aec00942bd64812f00e54016db0b5eaf151f13f18b6374bda41be95c405e7b",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Molina Healthcare Stock Beats the Industry: Is it Time to Buy or Hold?",
-    "u": "https://finnhub.io/api/news?id=29c05bc4cc079ff75d38fcd5936ad0c9b83e81833ca6e0a7dd2f9d9404994c09",
+    "h": "UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy?",
+    "u": "https://finnhub.io/api/news?id=8d6ed1f0269ae12cb91dd9bc67598f1480725f9e49dade2cf38117d2f8ca0df2",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "42 Sessions After The Peak, 2026 Looks Like 2000. Here Is What Happened Next",
-    "u": "https://finnhub.io/api/news?id=cb00f811c07330d9e903759fffd7a0758883a8227354b4aa33d0b86280bb488d",
-    "s": "SeekingAlpha",
-    "d": "Dec 7"
+    "h": "Is CVS Stock a Hold on Its Higher EPS and Operating Cash Flow Targets?",
+    "u": "https://finnhub.io/api/news?id=801b130e67b1be7685c9eb6267e9176614d3aff64e8995183fc2508cfa9def75",
+    "s": "Yahoo",
+    "d": "Dec 8"
    }
   ],
   "UNP": [
+   {
+    "h": "Norfolk Southern Has Paid Dividends Since 1982. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
+    "u": "https://finnhub.io/api/news?id=e70f1351f3fbe0a7e03bc30334a34f91bbd8f3ef2bab1bd5de7db3bcd373c965",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
    {
     "h": "DOJ delays comment on high-stakes Union Pacific-Norfolk Southern railroad merger until January 15",
     "u": "https://finnhub.io/api/news?id=37c42accbe11eb72ee2c2a7a320ed508fc0c90b81671f7a81ebb9e1812d4c6a9",
@@ -2691,15 +2695,15 @@
     "u": "https://finnhub.io/api/news?id=baf1590db71398275584a048d1a95ad681c7d0724320e706cc24285233b34ea5",
     "s": "Yahoo",
     "d": "Dec 4"
-   },
-   {
-    "h": "Union Pacific (NYSE:UNP) Lines Up a Technical Breakout With Top Trend Scores",
-    "u": "https://finnhub.io/api/news?id=2c009cda41457347a2622085896d84f139cdaea7ea6e8844686f84cfee30d26e",
-    "s": "ChartMill",
-    "d": "Dec 4"
    }
   ],
   "URI": [
+   {
+    "h": "United Rentals Recognized in Wall Street Journal Leadership Institute Best Boards Ranking",
+    "u": "https://finnhub.io/api/news?id=df3f3e66f5591dd29d68a8549249b3d6ad0684be9bd0434bd9ab07f0b02f6a57",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
    {
     "h": "Argent Trimmed United Rentals (URI) Despite Its Leading Market Position",
     "u": "https://finnhub.io/api/news?id=d6e53090e6f05e1f6c8f8889d9c307619eb0325ce4efaa9ceb56ab56463a36ea",
@@ -2711,75 +2715,75 @@
     "u": "https://finnhub.io/api/news?id=a0883e24449c1b5d9444e91d5236e7c7ee07dcfd10906f449c609411b3744de9",
     "s": "Yahoo",
     "d": "Dec 4"
-   },
-   {
-    "h": "Cintas Adds Matthew Flannery as Independent Director to Board",
-    "u": "https://finnhub.io/api/news?id=08abafeb5c1e98fc42942f63708cf93dae0a3e133942c8d29c053966358bd58c",
-    "s": "Yahoo",
-    "d": "Dec 3"
    }
   ],
   "V": [
    {
-    "h": "MULTIMEDIA UPDATE \u2013 Introducing Fortune\u2019s Ultimate Slots: A Bold New Look and Brand-New Game Experience",
-    "u": "https://finnhub.io/api/news?id=a3df2e01c4794bf58ac793ab482becadcf8921c76cc94aafac2742c0c80b3875",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "What Could Visa Stock Be Worth Three Years From Now?",
-    "u": "https://finnhub.io/api/news?id=a1269c2621543ca6fc15c61c34fc5e3554dce9a92957d9cdcaf3f1f96f3c7004",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Introducing Fortune\u2019s Ultimate Slots: A Bold New Look and Brand-New Game Experience",
-    "u": "https://finnhub.io/api/news?id=0b462cfff908b14b84d936cb2b75a39b5cd63f7a3e9c75bc449610441fc52114",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   }
-  ],
-  "VRTX": [
-   {
-    "h": "Brokers Suggest Investing in Vertex (VRTX): Read This Before Placing a Bet",
-    "u": "https://finnhub.io/api/news?id=5e8500950fe055cefc3ef8dea4c38be866ccb36930f1664e52c64f4db31c8250",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "5 Big Funds Bought Vertex Pharmaceuticals Last Quarter, While 6 Sold. Who\u2019s Right?",
-    "u": "https://finnhub.io/api/news?id=d9d538531a0c8b7881fc085a3c1600779d67d509f1ebb38bae92178a87ae2c83",
-    "s": "Yahoo",
-    "d": "Dec 7"
-   },
-   {
-    "h": "Vertex Pharmaceuticals CEO Addresses Povetacicept Review Delay, Sees Major IgAN Opportunity",
-    "u": "https://finnhub.io/api/news?id=317454b66909cf5309d8c4d4bcd9d10e721ed56038dbb57be46d08751dd46cc1",
-    "s": "Yahoo",
-    "d": "Dec 4"
-   }
-  ],
-  "VZ": [
-   {
-    "h": "Verizon Communications (VZ) Commits $8 Billion To Fiber And Spectrum Deals",
-    "u": "https://finnhub.io/api/news?id=7533d08edb892c0c613c55f56a47a39b9701ce25806f2dcf0c15d04599a56d82",
+    "h": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+    "u": "https://finnhub.io/api/news?id=686ab9595034524918513fa30075c85bbbc38f5d702e446a3e2d6b33e3577350",
     "s": "Yahoo",
     "d": "Dec 8"
    },
    {
-    "h": "Why the Market Dipped But Verizon Communications (VZ) Gained Today",
-    "u": "https://finnhub.io/api/news?id=6314e9c2e61c15bb726c30aa8af6ff1952b3708da5a874c01d99129425709b48",
+    "h": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
+    "u": "https://finnhub.io/api/news?id=813f5855bfb17433d4e22e73fbc6131a7398f5b561f578c81e9efac1a03656ac",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
    },
    {
-    "h": "Verizon, T-Mobile, and AT&T: telecom stock picks amid SpaceX competition fears",
-    "u": "https://finnhub.io/api/news?id=014bd4f6460498ce9dd204c707ef380f744efcf10551a66d32ec7c49001b6b2c",
+    "h": "This ETF Keeps About 100 of the S&P 500\u2019s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings",
+    "u": "https://finnhub.io/api/news?id=67e801eb7910c53dbefad9eb6e23739bd7d6786e1c5291cf2f351b60452915f2",
     "s": "Yahoo",
-    "d": "Dec 7"
+    "d": "Dec 8"
+   }
+  ],
+  "VRTX": [
+   {
+    "h": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+    "u": "https://finnhub.io/api/news?id=bea4d73494826002e718146b02c66a877b471386b75ebcee4f59f16b055478df",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
+    "u": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
+   {
+    "h": "Why Vera Therapeutics Stock Slumped Today",
+    "u": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   }
+  ],
+  "VZ": [
+   {
+    "h": "AST SpaceMobile vs. Firefly Aerospace: Which Space Infrastructure Stock Is a Better Buy for 2027?",
+    "u": "https://finnhub.io/api/news?id=4fe39842e535367f6256f16d2b8e7c28d7b749140302289725ee86ed6bea2956",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "AST SpaceMobile Wins From Blue Origin\u2019s $10 Billion Raise: Its BlueBirds 17 to 19 Are Booked on New Glenn",
+    "u": "https://finnhub.io/api/news?id=2bbfad3a65d2942e6f736316df5943d6923707f0d1c232b5f20c3926a31b0146",
+    "s": "Yahoo",
+    "d": "Dec 8"
+   },
+   {
+    "h": "My Top 10 High-Yield Picks For December 2026: One Yields 9%+",
+    "u": "https://finnhub.io/api/news?id=2ed0a26b0089d7538a201b1ef862e2d28da0aabdb2b089b0c770b4e9f156579c",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
    }
   ],
   "WM": [
+   {
+    "h": "Waste Management Proves That Trash Pays",
+    "u": "https://finnhub.io/api/news?id=570fbcfa6dd610cfe7a49b1778c8389082353099641fa0c39918d63db2ae1767",
+    "s": "SeekingAlpha",
+    "d": "Dec 8"
+   },
    {
     "h": "This Heico Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Monday",
     "u": "https://finnhub.io/api/news?id=a3d14a24b440de23d7b5977b1fe370a1b7aab36981806a2d956d23f3ae90a790",
@@ -2791,12 +2795,6 @@
     "u": "https://finnhub.io/api/news?id=7fce7ac484c23ad4ae5e182e7f4ee42f06d361f31940e616a5451729238b223c",
     "s": "Benzinga",
     "d": "Dec 7"
-   },
-   {
-    "h": "Can Waste Management\u2019s (WM) Landfill Network Give It an Unassailable Competitive Advantage?",
-    "u": "https://finnhub.io/api/news?id=3692ec16818b3003ced8b8cd68e8675f26fc982909791cab277e8c08b99feee3",
-    "s": "Yahoo",
-    "d": "Dec 5"
    }
   ]
  },
@@ -2849,8 +2847,8 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "ARE": {
-   "name": "Alexandria Real Estate Equities",
+  "APP": {
+   "name": "Applovin Corporation",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -2903,6 +2901,12 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
+  "C": {
+   "name": "Citigroup, Inc.",
+   "does": "Details unavailable.",
+   "why": "Heavy trading can follow news or earnings reports.",
+   "weigh": "Single stocks are riskier than funds that hold many."
+  },
   "CACI": {
    "name": "CACI International, Inc.",
    "does": "Details unavailable.",
@@ -2911,12 +2915,6 @@
   },
   "CDW": {
    "name": "CDW Corporation",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
-  "CMBS": {
-   "name": "iShares CMBS Bond ETF",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -2957,8 +2955,8 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "DDOG": {
-   "name": "Datadog, Inc.",
+  "CVX": {
+   "name": "Chevron Corporation",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -2975,8 +2973,8 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "EL": {
-   "name": "Estee Lauder Companies, Inc. (T",
+  "EOG": {
+   "name": "EOG Resources, Inc.",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -2993,20 +2991,8 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "FOXA": {
-   "name": "Fox Corporation",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
   "GEHCV": {
    "name": "GEHCV",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
-  "GH": {
-   "name": "Guardant Health, Inc.",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -3025,6 +3011,12 @@
   },
   "HPQ": {
    "name": "HP Inc.",
+   "does": "Details unavailable.",
+   "why": "Heavy trading can follow news or earnings reports.",
+   "weigh": "Single stocks are riskier than funds that hold many."
+  },
+  "IBM": {
+   "name": "International Business Machines",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -3191,6 +3183,12 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
+  "MRSH": {
+   "name": "Marsh",
+   "does": "Details unavailable.",
+   "why": "Heavy trading can follow news or earnings reports.",
+   "weigh": "Single stocks are riskier than funds that hold many."
+  },
   "MRVL": {
    "name": "Marvell Technology, Inc.",
    "does": "Details unavailable.",
@@ -3199,6 +3197,12 @@
   },
   "MSFT": {
    "name": "Microsoft Corporation",
+   "does": "Details unavailable.",
+   "why": "Heavy trading can follow news or earnings reports.",
+   "weigh": "Single stocks are riskier than funds that hold many."
+  },
+  "MU": {
+   "name": "Micron Technology, Inc.",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -3275,14 +3279,14 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "SHOP": {
-   "name": "Shopify Inc.",
+  "SNEJF": {
+   "name": "Sony Group Corporation",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "SNEJF": {
-   "name": "Sony Group Corporation",
+  "SPGI": {
+   "name": "S&P Global Inc.",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -3307,6 +3311,12 @@
   },
   "T": {
    "name": "AT&T Inc.",
+   "does": "Details unavailable.",
+   "why": "Heavy trading can follow news or earnings reports.",
+   "weigh": "Single stocks are riskier than funds that hold many."
+  },
+  "TBLA": {
+   "name": "Taboola.com Ltd.",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -3343,18 +3353,6 @@
   },
   "TPR": {
    "name": "Tapestry, Inc.",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
-  "TSLA": {
-   "name": "Tesla, Inc.",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
-  "TSM": {
-   "name": "Taiwan Semiconductor Manufactur",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
