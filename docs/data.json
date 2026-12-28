@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "Dec 25, 2026",
+ "updated": "Dec 28, 2026",
  "window_days": 90,
  "trades": [
   {
@@ -878,191 +878,211 @@
  ],
  "vol": [
   {
-   "t": "AFL",
-   "x": 0.6
+   "t": "AFCL",
+   "x": Infinity
   },
   {
    "t": "ANF",
-   "x": 0.6
+   "x": 1.3
   },
   {
-   "t": "CCK",
-   "x": 0.6
+   "t": "VEA",
+   "x": 1.3
   },
   {
-   "t": "ALNY",
-   "x": 0.5
-  },
-  {
-   "t": "AMG",
-   "x": 0.5
-  },
-  {
-   "t": "AYI",
-   "x": 0.5
-  },
-  {
-   "t": "CDNS",
-   "x": 0.5
-  },
-  {
-   "t": "ADBE",
-   "x": 0.4
-  }
- ],
- "vol_month": [
-  {
-   "t": "ALNY",
-   "x": 1.4
-  },
-  {
-   "t": "ABBV",
+   "t": "RH",
    "x": 1.2
   },
   {
-   "t": "ADBE",
-   "x": 1.2
-  },
-  {
-   "t": "AFL",
-   "x": 1.2
-  },
-  {
-   "t": "ASML",
+   "t": "A",
    "x": 1.1
   },
   {
-   "t": "BABAF",
+   "t": "HYBB",
    "x": 1.1
   },
   {
    "t": "BOKF",
-   "x": 1.1
+   "x": 1.0
   },
   {
-   "t": "CELH",
+   "t": "CLX",
+   "x": 1.0
+  }
+ ],
+ "vol_month": [
+  {
+   "t": "AFCL",
+   "x": Infinity
+  },
+  {
+   "t": "DXCM",
+   "x": 1.6
+  },
+  {
+   "t": "DIS",
+   "x": 1.4
+  },
+  {
+   "t": "IVV",
+   "x": 1.4
+  },
+  {
+   "t": "ALNY",
+   "x": 1.3
+  },
+  {
+   "t": "ADBE",
+   "x": 1.2
+  },
+  {
+   "t": "AFL",
+   "x": 1.2
+  },
+  {
+   "t": "ABBV",
    "x": 1.1
   }
  ],
  "news": {
-  "AAPL": [
+  "A": [
    {
-    "h": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
-    "u": "https://finnhub.io/api/news?id=3659a65e03df6519f3c02e3f6648efaa427399e6997c05a36e8afe71f1154922",
-    "s": "Yahoo",
-    "d": "Dec 25"
-   },
-   {
-    "h": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-    "u": "https://finnhub.io/api/news?id=2fc4cc8b5c4484f0679473568cfbf409046b22b409c3669dd98c597318aa1cad",
-    "s": "Yahoo",
-    "d": "Dec 25"
-   },
-   {
-    "h": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
-    "u": "https://finnhub.io/api/news?id=e8400a7bdcf83948804866c2c21a8df48469fb36ba95c2b48190bcd9cd21ff6c",
-    "s": "Yahoo",
-    "d": "Dec 25"
-   }
-  ],
-  "ABBV": [
-   {
-    "h": "AbbVie Inc. (ABBV) is Attracting Investor Attention: Here is What You Should Know",
-    "u": "https://finnhub.io/api/news?id=484f1d23bf1824cd8b425210fba0dcf8e5844c92ad116095f4567bf49908879c",
-    "s": "Yahoo",
-    "d": "Dec 25"
-   },
-   {
-    "h": "AbbVie (ABBV) Could Be 6% Undervalued On FDA Resubmission News",
-    "u": "https://finnhub.io/api/news?id=6bfca560e8cb53fbd315baa3f7ceddb25ce4c96081fd5e12c9f9f38d0d6d31a6",
+    "h": "Why Is Medtronic (MDT) Down 2.8% Since Last Earnings Report?",
+    "u": "https://finnhub.io/api/news?id=084d284826fd1ac6fe9f3896c2257cbabc4f23f33807376f8c742bce5d8ad8c7",
     "s": "Yahoo",
     "d": "Dec 24"
    },
    {
-    "h": "VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk",
-    "u": "https://finnhub.io/api/news?id=68722bbadcab1d75d1142923a0b07f3d9e61d94bf12684c4b38beb1b9fb59797",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   }
-  ],
-  "ABNB": [
-   {
-    "h": "Airbnb (ABNB) Could Become More Than a Booking Platform. Here\u2019s Why Wall Street Sees Upside",
-    "u": "https://finnhub.io/api/news?id=ea70b4c5a79fa57c7434fb862f4085bb1689fab83e50634a44854591676a740b",
-    "s": "Yahoo",
-    "d": "Dec 25"
+    "h": "Lithium Miners News For The Month Of December 2026",
+    "u": "https://finnhub.io/api/news?id=81b54320839ceee9fcc6995757174da762b8c442ad68c18f2d212ee874b6744d",
+    "s": "SeekingAlpha",
+    "d": "Dec 23"
    },
    {
-    "h": "Opinion: Booking\u2019s Selloff Is \u201cMostly Over AI Fears Which Are Unfounded.\u201d Time to Buy?",
-    "u": "https://finnhub.io/api/news?id=00c1df78ed4e80147906889a1af6dc53624a4a78b7c30ddc5efb1ac32700f603",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   },
-   {
-    "h": "Breakfast News: 4 Stocks That Surprised Us in 2026",
-    "u": "https://finnhub.io/api/news?id=8c02fb84e186f27acd69c13625abdb0d683a31caab861706732293d2fbfaea7f",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   }
-  ],
-  "ACN": [
-   {
-    "h": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
-    "u": "https://finnhub.io/api/news?id=6cbba4336fbf70bdf2c15e3e4c948c0b9c4eadd6d50b3f213753218b1d6a3f7f",
-    "s": "Yahoo",
-    "d": "Dec 25"
-   },
-   {
-    "h": "Accenture Stock And Other IT Services Names In Focus As Cybersecurity Spending Grows",
-    "u": "https://finnhub.io/api/news?id=0c86fe79fcfe2de67413abbee921b748baf4f4054c0d4d2e0871ffca6dbc5f27",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   },
-   {
-    "h": "Earnings Hold Firm Could Be A Game Changer For Accenture (ACN)",
-    "u": "https://finnhub.io/api/news?id=7cbcc32a8a70b867a0026cf15670b984bf47e8f541457955cb3028b138365958",
+    "h": "Agilent (A) Up 0.4% Since Last Earnings Report: Can It Continue?",
+    "u": "https://finnhub.io/api/news?id=c3e4911b3f4cebd9c9ccd0d2b59056d3df7310831e765b81f77514c1e51b5d81",
     "s": "Yahoo",
     "d": "Dec 23"
    }
   ],
+  "AAPL": [
+   {
+    "h": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+    "u": "https://finnhub.io/api/news?id=d4ec7c1d18dda769d4137090b7c474d144f960768986ffca22189740f3e0f2fb",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Top Analyst Reports for Apple, Visa & Cisco",
+    "u": "https://finnhub.io/api/news?id=6896a9716ac9970958cad31ab5657371ddadf4bf1adbc6494e1a21739343ed93",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
+    "u": "https://finnhub.io/api/news?id=2efca4c3f8cac4ad8215c61090c2eb8136ddaebccdaab86d800b63779100fb9b",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   }
+  ],
+  "ABBV": [
+   {
+    "h": "Can AbbVie (ABBV) Trade At A Discount After New Drug Deals?",
+    "u": "https://finnhub.io/api/news?id=ae5373969715cb1aaeccbca9c6a77162032dc4825b2dca8cb732c4a011a3882b",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Your AbbVie Shares Face A Slow Drug Price Risk",
+    "u": "https://finnhub.io/api/news?id=66e3e30f30fc275662ed17bb2453e81ba4461d2771b42e1849ce60073f9db648",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Can ABBV's Recent Move Help Establish a Foothold in the Obesity Space?",
+    "u": "https://finnhub.io/api/news?id=82600b3e6618273ab9f557b201b64bc2118516338498338a57f7350da7590f5a",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   }
+  ],
+  "ABNB": [
+   {
+    "h": "Is Booking Stock About To Rebound Again?",
+    "u": "https://finnhub.io/api/news?id=f396816713f9b64382f72d5483f35389a7e139b23a907c80f5fb2c759ea8f76a",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "AppLovin And Shopify Lead Our Ranking Of Founders",
+    "u": "https://finnhub.io/api/news?id=ea7595861eacd79fecf06359796fbe030497db030d9a02d781f71f9cd1c9c77f",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Airbnb (NASDAQ:ABNB) Builds a Breakout Setup on Top-Tier Technical Strength",
+    "u": "https://finnhub.io/api/news?id=ba966851d003e71dc2f8cae679a1b0923d67f6511a7f4669d4a273d97d5e0b75",
+    "s": "ChartMill",
+    "d": "Dec 28"
+   }
+  ],
+  "ACN": [
+   {
+    "h": "Want $3,000 In Passive Income? Invest $25,000 In Each of These 4 Dividend Stocks",
+    "u": "https://finnhub.io/api/news?id=697811b05a8daff70811957b725e828fccb093ca27a70464f49039d2dc885516",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Can AI-Driven Modernization Demand Reaccelerate Kyndryl's Growth?",
+    "u": "https://finnhub.io/api/news?id=2f2712641e2f7907e792e359df235dbba242b228b3359b665c7968ba9d60b8c5",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Accenture Says Currency Alone Lowered Its Profit Forecast",
+    "u": "https://finnhub.io/api/news?id=53d9025a8b818739b4b770e7f42aea2b418447ee143e6bcf599227c998f1d027",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   }
+  ],
   "ADBE": [
    {
-    "h": "Salesforce\u2019s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
-    "u": "https://finnhub.io/api/news?id=8c74a4f652be1096d347728b257551944e22735b674e8673d62a3eea86ed9850",
+    "h": "Figma Stock Got Much Cheaper As Its Sales Grew",
+    "u": "https://finnhub.io/api/news?id=fc0f99e2b174d9d3fb6f32a90f24d20bc79ab7a1bc68bcb9ace75a59c1511acb",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "4 Executives With Generous Pay Packages Despite Falling Stock Prices",
-    "u": "https://finnhub.io/api/news?id=2ace7e5cfad4a45a6bd4d2ad5dfeaf476cbf009dfc9e4996a8875b4393c6c798",
-    "s": "Benzinga",
-    "d": "Dec 25"
+    "h": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?",
+    "u": "https://finnhub.io/api/news?id=ac965e2246b23fd37affba2b92ad6d5504729d4aceee067de373cbed0ad75c94",
+    "s": "Yahoo",
+    "d": "Dec 27"
    },
    {
-    "h": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
-    "u": "https://finnhub.io/api/news?id=0b30512664a6352836efb41d3bbf6797cfb508bc4aeb78005024d5f3732991c3",
-    "s": "Yahoo",
-    "d": "Dec 24"
+    "h": "If AI Breaks Everything, I'd Retire On These 2 Dividends",
+    "u": "https://finnhub.io/api/news?id=c70340074222cda33ac0a20f1f31adeb1dc88e7186cdffc6b9363087e01b943e",
+    "s": "SeekingAlpha",
+    "d": "Dec 27"
    }
   ],
   "AFL": [
+   {
+    "h": "Can GL Sustain Life Insurance Growth Amid Weak Sales Momentum?",
+    "u": "https://finnhub.io/api/news?id=6138e27bf9a2d65d722ec23895b8a7fc0cb00aa6ae665d92ce6a55cf5aa7fe85",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "\u2018They\u2019re Not a Good Buy Even If You Had a Bunch of Money\u2019: Ramsey to Medicaid Mom Paying for Cancer and ICU Policies",
+    "u": "https://finnhub.io/api/news?id=48917aee5e8fe133e5a1df2e5c63a28418d14040641f1ff490947c21ef5a8436",
+    "s": "Yahoo",
+    "d": "Dec 27"
+   },
    {
     "h": "Aflac Stock: 3 Key Takeaways Investors Should Know",
     "u": "https://finnhub.io/api/news?id=4ca8116967d31746cb50e2c6e47ae15e0d1482efacffe4241c8593add282d7a0",
     "s": "Yahoo",
     "d": "Dec 24"
-   },
-   {
-    "h": "How Many Shares of Lincoln National, Aflac or Unum Pay $1,000 a Month in Dividends?",
-    "u": "https://finnhub.io/api/news?id=5d35fdca53ba15df6c3828ec50fe7da82ab02a20b3eb338ac385b0ed69cb2886",
-    "s": "Yahoo",
-    "d": "Dec 23"
-   },
-   {
-    "h": "Aflac (AFL) Stock May Be 35% Undervalued After CFO Change",
-    "u": "https://finnhub.io/api/news?id=a0753a9f94472aefc1137ff701351c01b28e116c17b09c7d16361ba976e9dcac",
-    "s": "Yahoo",
-    "d": "Dec 23"
    }
   ],
   "ALNY": [
@@ -1087,45 +1107,31 @@
   ],
   "AMD": [
    {
-    "h": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
-    "u": "https://finnhub.io/api/news?id=43a3ff4307056dbfc8a21fbdb3f6711a6dc5278e5b05f247c25b4f15250a97ee",
+    "h": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal",
+    "u": "https://finnhub.io/api/news?id=25b4fa440ea34e15b8f6b93b88761e26ab7d1e2f8ad99105b43ff00f359cc8fb",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
-    "u": "https://finnhub.io/api/news?id=8ddaf7424322b8d0dafd97a14a83d6ce39f3f4de58200b6b255de7ae48944ea1",
+    "h": "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
+    "u": "https://finnhub.io/api/news?id=12148bab3b0bd18a5cd7429704d6ccae3972ace2c58571873fa88184dc7c97a1",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
-    "u": "https://finnhub.io/api/news?id=8190917ad0f51f88b09f626a3e4e605872b1c61279ff3853f2d068be3d810d4c",
+    "h": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here\u2019s Why",
+    "u": "https://finnhub.io/api/news?id=dfe757f8d6a3d9fe5841ebf1888bab71f5bc0a272ea4128fb4139b53a21eb36c",
     "s": "Yahoo",
-    "d": "Dec 25"
-   }
-  ],
-  "AMG": [
-   {
-    "h": "Affiliated Managers (AMG) Upgraded to Strong Buy: Here's Why",
-    "u": "https://finnhub.io/api/news?id=7f9071506a296a6da2bbcec0e28ae5e4ef94bfae71f181cff2813a13922789d5",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   },
-   {
-    "h": "New Strong Buy Stocks for December 24th",
-    "u": "https://finnhub.io/api/news?id=d7514e582cf5318639ab01c26432322a88019e654022d4aaaa8743916b40c28e",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   },
-   {
-    "h": "The Great Sector Rotation - Has The Switch Been Flipped?",
-    "u": "https://finnhub.io/api/news?id=3bafc02cba8c5551a959b1cb212856e26bc1ee73c573b2f79203f558a4c6ea18",
-    "s": "SeekingAlpha",
-    "d": "Dec 23"
+    "d": "Dec 28"
    }
   ],
   "ANF": [
+   {
+    "h": "AMD's Lisa Su Tops Our Ranking Of Women CEOs",
+    "u": "https://finnhub.io/api/news?id=9162ec52be9a156937ea171ff109064a9817060f5b9429c3989b28804032ecee",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
    {
     "h": "Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?",
     "u": "https://finnhub.io/api/news?id=282917d4e4fca676a2e283e57c2ff9c57f7e3ca5ae60fa52000edcb587737230",
@@ -1137,159 +1143,113 @@
     "u": "https://finnhub.io/api/news?id=5a27065bf9dacb9909570204c27c1122fdddd66004be641583f3d611a52b451e",
     "s": "Yahoo",
     "d": "Dec 24"
-   },
-   {
-    "h": "The Zacks Analyst Blog Highlights Abercrombie & Fitch, Ralph Lauren, Wolverine, Wide and Crocs",
-    "u": "https://finnhub.io/api/news?id=d8e6800533b451eb90946e1613767290742b056eac9e09ccc382a8075663a427",
-    "s": "Yahoo",
-    "d": "Dec 24"
    }
   ],
   "ASML": [
    {
-    "h": "Cramer Hates the Setup, Washington Wants Rules, and I\u2019m Still Buying ASML on Red Days",
-    "u": "https://finnhub.io/api/news?id=c0643ebb9a04bbb8ab5289de5c2158b3708c9ebe9aa0b155490cb0b8fc9c888b",
-    "s": "Yahoo",
-    "d": "Dec 25"
+    "h": "2027: Stagflation Is Becoming A Distinct Possibility",
+    "u": "https://finnhub.io/api/news?id=83e409a81b7c4d5ac0f3f320fd06df00f83b591233d7cf1868482bacff6d67ff",
+    "s": "SeekingAlpha",
+    "d": "Dec 28"
    },
    {
-    "h": "Cathie Wood: AI Faces \u201cChip Shortages That Could Persist,\u201d Not the Telecom Bubble\u2019s Glut. Micron\u2019s Bears Should Listen",
-    "u": "https://finnhub.io/api/news?id=e6d567a842abeb3eeabadb14b132f957887360727e1ecf00f73e2f449eeb6171",
+    "h": "Here\u2019s What Positions ASML Holding N.V. (ASML) for Multi-Year Returns",
+    "u": "https://finnhub.io/api/news?id=b203260d9dcdecae5097d34772bbaceeab77c96735056fc2cf088306cfc64ccc",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "\u201cI\u2019m Going to Sign It\u201d: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
-    "u": "https://finnhub.io/api/news?id=c9318f938749825521ed5ff6c362af0c7da829e986477d9ac5e5130de34a2552",
+    "h": "Sandisk Falls 2% as Trump Lets Chip Export Bill Become Law, Calling It a National Security Danger",
+    "u": "https://finnhub.io/api/news?id=a1d3a0e81d01dcbd8a1919c2271aa203cdde0c309e32fec1fc79c30d60c32e24",
     "s": "Yahoo",
-    "d": "Dec 25"
-   }
-  ],
-  "AYI": [
-   {
-    "h": "Acuity Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
-    "u": "https://finnhub.io/api/news?id=47b719585632c5c0df608d7754ebfe8f7800c89786c1afe2319bd78e26b96a03",
-    "s": "Benzinga",
-    "d": "Dec 23"
-   },
-   {
-    "h": "Acuity (AYI) Stock May Trade At A 22% Discount On Cash Flow",
-    "u": "https://finnhub.io/api/news?id=03f2ad7052bb7ba25d3b558ffb7e19b79f42d2149501674039188f2ea5e3a82f",
-    "s": "Yahoo",
-    "d": "Dec 22"
-   },
-   {
-    "h": "Helio Genomics, Developer of the HelioLiver\u2122 Blood Test for Early Detection of Liver Cancer, and East West Ave Acquisition Corp. Announce Proposed Business Comb",
-    "u": "https://finnhub.io/api/news?id=a5944524cdc8fef90da2b7adbb21fab17bff16a3ec5a99ce39c720bfcb1e5a56",
-    "s": "Yahoo",
-    "d": "Dec 22"
+    "d": "Dec 28"
    }
   ],
   "BABA": [
    {
-    "h": "Trump\u2019s Team Extends the China Trade Truce to July 10, 2027. That\u2019s Six More Months of Relief for PDD and Alibaba",
-    "u": "https://finnhub.io/api/news?id=5c294155cb05f242cb1b7e386c07666e5812129704321ea5deccf25f2527797e",
-    "s": "Yahoo",
-    "d": "Dec 24"
+    "h": "Why Is Intel Stock Falling Monday?",
+    "u": "https://finnhub.io/api/news?id=6dbf5a12107e45360c0158d932bfa55e172704dc177dec21100eaa5ad2677b1c",
+    "s": "Benzinga",
+    "d": "Dec 28"
    },
    {
-    "h": "Brokers Suggest Investing in Alibaba (BABA): Read This Before Placing a Bet",
-    "u": "https://finnhub.io/api/news?id=2540aacabd46e33c1c8cf15c03e6f892d9c6cf7497e9cb2c202b405126b14e86",
-    "s": "Yahoo",
-    "d": "Dec 24"
+    "h": "Bilibili shares are trading higher after Benchmark raised its price target on the stock from $28 to $29.",
+    "u": "https://finnhub.io/api/news?id=790b46b10afb1c8e10370b1b94137574bd7e822bbeb9c961d666d24ca7fe83ca",
+    "s": "Benzinga",
+    "d": "Dec 28"
    },
    {
-    "h": "E-Commerce Update - Digital Transformation Reshapes the Global Retail Landscape",
-    "u": "https://finnhub.io/api/news?id=c624a15229eb8ec5ace35fc9e1912d9cca02ea90cef6c37d9c3d29c3cf99dcce",
-    "s": "Yahoo",
-    "d": "Dec 24"
+    "h": "Reported December 27, 'Trump warns chip bill could lead to World War III' - Axios Exclusive",
+    "u": "https://finnhub.io/api/news?id=c1a064d6731714a2aba74bf73547fd5ce357d63245851ffee7facc2cb7c1b80e",
+    "s": "Benzinga",
+    "d": "Dec 28"
    }
   ],
-  "BABAF": [
+  "BOKF": [
    {
-    "h": "Trump\u2019s Team Extends the China Trade Truce to July 10, 2027. That\u2019s Six More Months of Relief for PDD and Alibaba",
-    "u": "https://finnhub.io/api/news?id=5c294155cb05f242cb1b7e386c07666e5812129704321ea5deccf25f2527797e",
+    "h": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE\u2019s 20-Year History",
+    "u": "https://finnhub.io/api/news?id=c7f50a607f89aa3d577f9e08beb0c8be6b163743f63fb181b341f434e28ec34c",
     "s": "Yahoo",
-    "d": "Dec 24"
-   },
-   {
-    "h": "Brokers Suggest Investing in Alibaba (BABA): Read This Before Placing a Bet",
-    "u": "https://finnhub.io/api/news?id=2540aacabd46e33c1c8cf15c03e6f892d9c6cf7497e9cb2c202b405126b14e86",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   },
-   {
-    "h": "E-Commerce Update - Digital Transformation Reshapes the Global Retail Landscape",
-    "u": "https://finnhub.io/api/news?id=c624a15229eb8ec5ace35fc9e1912d9cca02ea90cef6c37d9c3d29c3cf99dcce",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   }
-  ],
-  "CCK": [
-   {
-    "h": "Crown Holdings (CCK) Stock Looks Reasonable As Its 34% Run Continues",
-    "u": "https://finnhub.io/api/news?id=e3e802ebe4e5190c12e2bbf616d252da0e79724273bc1120c3a8cabcd94a55c3",
-    "s": "Yahoo",
-    "d": "Dec 23"
+    "d": "Dec 26"
    }
   ],
   "CDNS": [
    {
-    "h": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength \u2014 Says Hyperscaler Capex Is The Next Catalyst",
-    "u": "https://finnhub.io/api/news?id=9525168e19581eed9a47c1c312f4c4beccf3f425c3d9dbf4802999cae974e51b",
+    "h": "Musk: Grok 1.8T Is \u201cMeeting or Exceeding\u201d Every Public AI Model at Chip Design. That\u2019s a Threat to Anthropic\u2019s Lead",
+    "u": "https://finnhub.io/api/news?id=af16b857c9e455168c1f5913c63578c36c4245b01e32c8dd7fd0478a9444a563",
     "s": "Yahoo",
-    "d": "Dec 24"
+    "d": "Dec 28"
    },
    {
-    "h": "What Next For Synopsys Stock After The Drop?",
-    "u": "https://finnhub.io/api/news?id=fcf62504fb56b9d26b1d3253a411af45f263a701846ffbf956d89f640e0b6efa",
+    "h": "Can AI Infrastructure Demand Drive More Upside for Rambus Stock in 2027?",
+    "u": "https://finnhub.io/api/news?id=6530057d0133224e9699ab254a3f24651e0063486bea6b923c24b1477701383b",
     "s": "Yahoo",
-    "d": "Dec 24"
+    "d": "Dec 28"
    },
    {
-    "h": "Top Robotics Stocks to Add to Your Portfolio for 2027",
-    "u": "https://finnhub.io/api/news?id=2fcb4519593151fd6a80487f413bf7e1944800d9169b21c33bb4b9cfb92c6073",
+    "h": "Cadence Design Systems (CDNS) Raised Revenue Guidance As Physical AI Gains Traction",
+    "u": "https://finnhub.io/api/news?id=aa8395e9154ae8f59e1eeecc31a9e05823588d39656fa95343a4e69f0985aff2",
     "s": "Yahoo",
-    "d": "Dec 24"
-   }
-  ],
-  "CELH": [
-   {
-    "h": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
-    "u": "https://finnhub.io/api/news?id=1671f0d66a454370b7f79608e3d56a899132eb6f43181596ad25c5da58c2cc0c",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   },
-   {
-    "h": "Investors Heavily Search Celsius Holdings Inc. (CELH): Here is What You Need to Know",
-    "u": "https://finnhub.io/api/news?id=3aa06a5e0c15bcca801a944e8aa3dbb1e07dc205375bde77a9b0717fff65db1c",
-    "s": "Yahoo",
-    "d": "Dec 24"
-   },
-   {
-    "h": "How Much Further Could Vita Coco Stock Fall?",
-    "u": "https://finnhub.io/api/news?id=5a39f2b04335deacbe129ba397e634c5b8433a4af804cf394c1ddd53ab5b1a0a",
-    "s": "Yahoo",
-    "d": "Dec 22"
+    "d": "Dec 27"
    }
   ],
   "CIEN": [
    {
-    "h": "Ciena (CIEN) is an Incredible Growth Stock: 3 Reasons Why",
-    "u": "https://finnhub.io/api/news?id=2980877a52a6e586a16c315b051c7a885865be6a58f8128baaef1ad0e8355386",
+    "h": "Why Ciena Stock's Fall Hasn't Made It Safer",
+    "u": "https://finnhub.io/api/news?id=46ec68bfc921f6158708a56e32af38794b7f54225374b71c40ec5cb33ce005ec",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "S&P 500 Top Gainers and Losers in Today's US Session",
-    "u": "https://finnhub.io/api/news?id=d6ae6ba616378de4cf715f1e408ae722c40a8aef1404b89252da90e2c69325d8",
-    "s": "ChartMill",
+    "h": "Is Ciena Stock Outperforming the Dow?",
+    "u": "https://finnhub.io/api/news?id=3cd7ac11adf763bb3d2bf8746c0d9023f29effe99f9bb0767dee7ade06e78234",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Calix: Software Is Delivering; Now Earnings Need To Catch Up",
+    "u": "https://finnhub.io/api/news?id=e33ad41094d056b5e227f60f28ea3b24ac05466a09272c10e7ef2351978b6926",
+    "s": "SeekingAlpha",
+    "d": "Dec 26"
+   }
+  ],
+  "CLX": [
+   {
+    "h": "Clorox Pays $3,680 More in Annual Dividends Than Church & Dwight on a $100,000 Investment",
+    "u": "https://finnhub.io/api/news?id=0a408615ff660ffd7254aa36714238149852c19bbba199b5dc7841b4d8640b13",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "How Many Shares of Procter & Gamble or Clorox Pay $1,000 a Month in Dividends?",
+    "u": "https://finnhub.io/api/news?id=3a6963b15955c94103883d1a9ff10856f0782cda0671428ae9840f7f4ee25fc5",
+    "s": "Yahoo",
     "d": "Dec 24"
    },
    {
-    "h": "S&P 500 Downward Gap Movers on December 24, 2026",
-    "u": "https://finnhub.io/api/news?id=a08a1ce5c6ac735f259cbc48a7ad02cebf7567bae53fcec1e2d727a688a38340",
-    "s": "ChartMill",
+    "h": "Clorox's Growth Prospects for 2027: Should You Buy or Hold?",
+    "u": "https://finnhub.io/api/news?id=b625e020650ab0bc466f5f0a79300af94ea40544e96120a0583be320add1fea2",
+    "s": "Yahoo",
     "d": "Dec 24"
    }
   ],
@@ -1305,75 +1265,75 @@
     "u": "https://finnhub.io/api/news?id=093c5b820c5c875db7eebfb945d66280f0d14b2f4f56002338b6a7d91bad8c29",
     "s": "SeekingAlpha",
     "d": "Dec 24"
-   },
-   {
-    "h": "High Yields, High Quality: Positioning For 2027",
-    "u": "https://finnhub.io/api/news?id=b3f1217cabbce1ddea3afa9bd43bdb1257bddac1b1d0f6419a5f0749b96f3e63",
-    "s": "SeekingAlpha",
-    "d": "Dec 19"
    }
   ],
   "CMI": [
    {
-    "h": "AT&T or Cummins: Only One Gets My Dividend Dollars for the Next 10 Years",
-    "u": "https://finnhub.io/api/news?id=d9b65b6db23c784a5200b197f2d02f1fa3cbe9f1aefefce612af29b2d5de6826",
+    "h": "Should You Pick Caterpillar Stock Over Its Competitors?",
+    "u": "https://finnhub.io/api/news?id=5f36565470c5d8853d40caffc2294faa700657d90515de8eb530719e6bf5bc66",
     "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "How Would Cheap Cummins Stock Fit Your Portfolio?",
+    "u": "https://finnhub.io/api/news?id=e39664e0f59652737c5c834342046addf538fe8541c74f65a944faad1d7a6896",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
+   {
+    "h": "Rep. Hern Trims Cummins Holdings Again, Selling Up To $50,000",
+    "u": "https://finnhub.io/api/news?id=52136ea7ce2c975199484d61a0954655abfcb8ba52af802db7b71ba2cbba797a",
+    "s": "Benzinga",
     "d": "Dec 25"
-   },
-   {
-    "h": "Industrial's AI Drag",
-    "u": "https://finnhub.io/api/news?id=0521f7e440e0f41bd0242b12806b3558ed0a6008db646b6531b41923bd587727",
-    "s": "SeekingAlpha",
-    "d": "Dec 24"
-   },
-   {
-    "h": "Better Dividend Stock for Retirees: Cummins vs. Union Pacific",
-    "u": "https://finnhub.io/api/news?id=a1690c74153be5679d5a49b36441cb1a00ce8d9e3b38abc9fb2e0556d4ba7061",
-    "s": "Yahoo",
-    "d": "Dec 24"
    }
   ],
   "COF": [
    {
-    "h": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30",
-    "u": "https://finnhub.io/api/news?id=f2186635b8864c3ce4ff9d26e59670ac088940af8f67a0447c48d34ffa2f5452",
-    "s": "Yahoo",
-    "d": "Dec 25"
+    "h": "What America's Largest Banks Just Told Us About The Economy, Dealmaking, And AI In 2027",
+    "u": "https://finnhub.io/api/news?id=1f6f741477d14c70f6f1fde3f77d08e6f63fc4b447c0aa941b1a6853fb85845d",
+    "s": "SeekingAlpha",
+    "d": "Dec 28"
    },
    {
-    "h": "5 Best Long-Term Stocks To Buy According to English Capital Management",
-    "u": "https://finnhub.io/api/news?id=996be586f0b2626d2806945aa1530eab23f1f4ae04c355e9821dd4321f5665e7",
+    "h": "3 Large Cap Value Stocks With Strong Cash Flow as Fed Pressure Builds",
+    "u": "https://finnhub.io/api/news?id=b5636ceae5c31f7bbed1b0fffb509ac943a82ba72ed7a307cc63745d4138ad98",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "Bank Stocks Just Entered a Bear Market\u2014Here\u2019s Why Hedge Funds Are Betting on These 5 Stocks",
-    "u": "https://finnhub.io/api/news?id=cc0419ac9139144a4f54bf479a0a70f45598d6022122cd8a37a24c7aec7fb918",
+    "h": "Capital One (COF) Stock Looks Below Fair Value Even After News",
+    "u": "https://finnhub.io/api/news?id=b2863b533884fb6ea378cde5f85941fb82057585658d7fad1078666c900fa431",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 26"
    }
   ],
   "COST": [
    {
-    "h": "Most major retailers are closed on Christmas, but not these",
-    "u": "https://finnhub.io/api/news?id=29ae733f3271632fea6f92116880cb47254980272366c11f8ea5083146637c58",
+    "h": "Disney's healthcare cuts expose a growing nightmare for American workers",
+    "u": "https://finnhub.io/api/news?id=c786be30a0a8471718ccc1e6a06f9b717649323debd625ceb74b2f03ad23fc00",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
-    "u": "https://finnhub.io/api/news?id=a7f28006c92de74505a50eba927a3164c5508c980d49b46d09c79738e5126b98",
+    "h": "Is It Too Late To Buy Costco Stock?",
+    "u": "https://finnhub.io/api/news?id=a1f830ae0d153f68af0ff9542f41dd6b7e9fbd1a3ca1971f002cdec5a1161045",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "Costco gives members a whole new way to shop",
-    "u": "https://finnhub.io/api/news?id=e4e8c850cf9352c72aa621f1be05d4db1d4f12d7fc7465194938831008fc7a76",
+    "h": "Will Target Beauty Studio Lift Sales Across Its 600-Plus Stores?",
+    "u": "https://finnhub.io/api/news?id=820ab503348008092eff2d3cd40d4c400cbd5a2068af6c83ef400568890582d3",
     "s": "Yahoo",
-    "d": "Dec 24"
+    "d": "Dec 28"
    }
   ],
   "CSX": [
+   {
+    "h": "CSX Corp. Announces Date for Fourth Quarter Earnings Release and Conference Call",
+    "u": "https://finnhub.io/api/news?id=e2b27300510bdfcdb658bc82a634e7606f502b45af371bb7eef47576cb59349c",
+    "s": "Yahoo",
+    "d": "Dec 28"
+   },
    {
     "h": "Industrial's AI Drag",
     "u": "https://finnhub.io/api/news?id=0521f7e440e0f41bd0242b12806b3558ed0a6008db646b6531b41923bd587727",
@@ -1385,56 +1345,56 @@
     "u": "https://finnhub.io/api/news?id=65adc6eb89e7168a60f7e704119d657405eae06d4ba092f11e2eb6092850b012",
     "s": "Yahoo",
     "d": "Dec 24"
-   },
-   {
-    "h": "Is CSX (CSX) Cheap On Its New Safety Push Or Already Fully Valued?",
-    "u": "https://finnhub.io/api/news?id=56971bf0529cbc34a28963b19d4ca85dd305c27fbe850cf18b8da40eebd9720c",
-    "s": "Yahoo",
-    "d": "Dec 23"
    }
   ],
   "CVS": [
    {
-    "h": "CVS Health (CVS) Rises Higher Than Market: Key Facts",
-    "u": "https://finnhub.io/api/news?id=a4bd5f7699d8f40ccfed129c76729a118a34d9b21a840d97e6e594b63abd8b62",
+    "h": "Better Dividend Stock for Retirees: CVS vs. Hercules Capital",
+    "u": "https://finnhub.io/api/news?id=4b15e79fbd3a0a61448069dab1332da928db4775d4abd41ab550265688523b5e",
     "s": "Yahoo",
-    "d": "Dec 24"
+    "d": "Dec 28"
    },
    {
-    "h": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
-    "u": "https://finnhub.io/api/news?id=088b17741ede7c5c6507d33dd83b078efd536639d5511530a37c67b2b7c0aa8c",
+    "h": "How Moderna stock soared 750% to become the S&P 500's top performer",
+    "u": "https://finnhub.io/api/news?id=fbaf533e97dba431e48891800232d50d92bfa0e9b66e3a43c4556ddbb3cdf710",
     "s": "Yahoo",
-    "d": "Dec 24"
+    "d": "Dec 28"
    },
    {
-    "h": "Mark Cuban Makes 10 Demands to Fix Healthcare and No. 1 Says Treat Insurance Giants Like AT&T: 'Break Them Up Fully'",
-    "u": "https://finnhub.io/api/news?id=e48be57430f6418727368cda2cc0d424c36939088c8ccc683bb895f8a6afafda",
-    "s": "Benzinga",
-    "d": "Dec 24"
+    "h": "Why CVS Health Stock Costs Less Than Slower-Growing Peers",
+    "u": "https://finnhub.io/api/news?id=c4e9fc8412e730dd844e8ead1cd950e0620071a6c8b69c0f79cd591ec3c57426",
+    "s": "Yahoo",
+    "d": "Dec 28"
    }
   ],
   "CVX": [
    {
-    "h": "Chevron or Ingredion: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
-    "u": "https://finnhub.io/api/news?id=9301b826a65a8278fa8c9d43bcedc4537c8644d37d1678839f3800cb1348d5b9",
+    "h": "Could You Have Seen Venture Global Stock's Run Coming?",
+    "u": "https://finnhub.io/api/news?id=11b8e8e975a5aba9be9c4c556cb67c1fd33b5f959eb1bc031f6f199c57da80ab",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
-    "u": "https://finnhub.io/api/news?id=d75dd492ef7435e777a18f28392a24fde596f041d9f2d8d6ea81e23197999e31",
+    "h": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?",
+    "u": "https://finnhub.io/api/news?id=a63e0a1058b24bd75be4e61d7288a0dd643950f3b26c931c451af41a0a032987",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    },
    {
-    "h": "Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News",
-    "u": "https://finnhub.io/api/news?id=cc330c78c3cc7557f914c7acb45d36219d93f075a4f91a001df33d4881508727",
+    "h": "3 Funds With Oil And Gas Exposure After Iraqs 12 Million Bpd Reset",
+    "u": "https://finnhub.io/api/news?id=a01e6f77030441739e20886e5e2f5fb8f76de0eaba3130f265a5ea5ac4405306",
     "s": "Yahoo",
-    "d": "Dec 25"
+    "d": "Dec 28"
    }
   ]
  },
  "stocks": {
+  "A": {
+   "name": "Agilent Technologies, Inc.",
+   "does": "Details unavailable.",
+   "why": "Heavy trading can follow news or earnings reports.",
+   "weigh": "Single stocks are riskier than funds that hold many."
+  },
   "AAPL": {
    "name": "Apple Inc.",
    "does": "Details unavailable.",
@@ -1465,6 +1425,12 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
+  "AFCL": {
+   "name": "Amcor Financial Corp",
+   "does": "Details unavailable.",
+   "why": "Heavy trading can follow news or earnings reports.",
+   "weigh": "Single stocks are riskier than funds that hold many."
+  },
   "AFL": {
    "name": "AFLAC Incorporated",
    "does": "Details unavailable.",
@@ -1483,12 +1449,6 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "AMG": {
-   "name": "Affiliated Managers Group, Inc.",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
   "ANF": {
    "name": "Abercrombie & Fitch Company",
    "does": "Details unavailable.",
@@ -1501,19 +1461,7 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "AYI": {
-   "name": "Acuity Inc.",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
   "BABA": {
-   "name": "Alibaba Group Holding Limited",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
-  "BABAF": {
    "name": "Alibaba Group Holding Limited",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
@@ -1525,26 +1473,20 @@
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "CCK": {
-   "name": "Crown Holdings, Inc.",
-   "does": "Details unavailable.",
-   "why": "Heavy trading can follow news or earnings reports.",
-   "weigh": "Single stocks are riskier than funds that hold many."
-  },
   "CDNS": {
    "name": "Cadence Design Systems, Inc.",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "CELH": {
-   "name": "Celsius Holdings, Inc.",
+  "CIEN": {
+   "name": "Ciena Corporation",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
   },
-  "CIEN": {
-   "name": "Ciena Corporation",
+  "CLX": {
+   "name": "Clorox Company (The)",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
@@ -1815,6 +1757,12 @@
   },
   "PWR": {
    "name": "Quanta Services, Inc.",
+   "does": "Details unavailable.",
+   "why": "Heavy trading can follow news or earnings reports.",
+   "weigh": "Single stocks are riskier than funds that hold many."
+  },
+  "RH": {
+   "name": "Rh",
    "does": "Details unavailable.",
    "why": "Heavy trading can follow news or earnings reports.",
    "weigh": "Single stocks are riskier than funds that hold many."
